@@ -1,0 +1,183 @@
+{
+  "degree": {
+    "total_rows": 2084,
+    "confidence_counts": {
+      "high": 2078,
+      "medium": 6,
+      "low": 0
+    },
+    "warning_counts": {
+      "heuristic_institution_split": 4,
+      "requirements_text_not_parsed": 2
+    },
+    "sample_low_confidence": []
+  },
+  "diploma": {
+    "total_blocks": 26,
+    "total_programmes": 230,
+    "confidence_counts": {
+      "high": 26,
+      "medium": 0,
+      "low": 0
+    },
+    "warning_counts": {},
+    "blocks": [
+      {
+        "category": "ENGINEERING",
+        "programme_count": 1,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "ENGINEERING",
+        "programme_count": 43,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "TECHNICAL",
+        "programme_count": 1,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "TECHNICAL",
+        "programme_count": 1,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "TECHNICAL",
+        "programme_count": 1,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "TECHNICAL",
+        "programme_count": 11,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "COMPUTING",
+        "programme_count": 7,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "BUSINESS",
+        "programme_count": 46,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "TOURISM AND HOTEL MANAGEMENT",
+        "programme_count": 24,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "CLOTH AND TEXTILE",
+        "programme_count": 8,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "HEALTH SCIENCES",
+        "programme_count": 1,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "HEALTH SCIENCES",
+        "programme_count": 2,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "HEALTH SCIENCES",
+        "programme_count": 2,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "HEALTH SCIENCES",
+        "programme_count": 2,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "HEALTH SCIENCES",
+        "programme_count": 9,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "HEALTH SCIENCES",
+        "programme_count": 12,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "SCIENCES",
+        "programme_count": 1,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "SCIENCES",
+        "programme_count": 2,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "SCIENCES",
+        "programme_count": 8,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "SCIENCES",
+        "programme_count": 1,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "SCIENCES",
+        "programme_count": 5,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "EDUCATION (SCIENCE)",
+        "programme_count": 8,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "EDUCATION (ARTS)",
+        "programme_count": 4,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "EDUCATION (ARTS)",
+        "programme_count": 4,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "EDUCATION (ARTS)",
+        "programme_count": 2,
+        "confidence": "high",
+        "warnings": []
+      },
+      {
+        "category": "HUMANITIES",
+        "programme_count": 24,
+        "confidence": "high",
+        "warnings": []
+      }
+    ]
+  }
+}
