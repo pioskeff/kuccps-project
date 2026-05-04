@@ -366,14 +366,18 @@ def parse_diploma_blocks(pages: list[str]) -> list[ParsedDiplomaBlock]:
     text = re.sub(r"\s+", " ", text).strip()
 
     category_pattern = re.compile(
-        "(" + "|".join(re.escape(category) for category in DIPLOMA_CATEGORIES) + r")(?=\s*Mean Grade)"
+        "(" + "|".join(re.escape(category) for category in DIPLOMA_CATEGORIES if category != "ENGINEERING") + r")(?=\s*Mean Grade)"
     )
-    matches = list(category_pattern.finditer(text))
+    matches = []
+    engineering_match = re.search(r"REQUIREMENTS\s*(ENGINEERING)(?=\s*Mean Grade)", text)
+    if engineering_match:
+        matches.append(("ENGINEERING", engineering_match.start(1), engineering_match.end(1)))
+    matches.extend((match.group(0), match.start(), match.end()) for match in category_pattern.finditer(text))
+    matches.sort(key=lambda item: item[1])
     blocks = []
-    for index, match in enumerate(matches):
-        start = match.end()
-        end = matches[index + 1].start() if index + 1 < len(matches) else len(text)
-        category = match.group(0)
+    for index, (category, _match_start, match_end) in enumerate(matches):
+        start = match_end
+        end = matches[index + 1][1] if index + 1 < len(matches) else len(text)
         category_body = text[start:end].strip()
         requirement_chunks = [
             chunk.strip()
