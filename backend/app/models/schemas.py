@@ -105,3 +105,36 @@ class BasketRecommendationResponse(BaseModel):
     risk_level: Literal["low", "balanced", "high", "incomplete"]
     warnings: list[str] = Field(default_factory=list)
     selected_count: int
+
+
+class AssessmentScoreRequest(BaseModel):
+    answers: dict[str, str]
+
+
+class TraitScoreResponse(BaseModel):
+    trait: str
+    score: int
+
+
+class CareerProfileResponse(BaseModel):
+    id: str
+    title: str
+    description: str
+    market_signal: str
+    related_keywords: list[str]
+    fit: dict[str, int]
+
+
+class CareerMatchResponse(BaseModel):
+    career: CareerProfileResponse
+    score: int
+    fit_reasons: list[str]
+
+
+class AssessmentScoreResponse(BaseModel):
+    traits: dict[str, int]
+    top_traits: list[TraitScoreResponse]
+    answer_labels: dict[str, str]
+    structured_profile: dict[str, list[str]]
+    career_matches: list[CareerMatchResponse]
+    recommended_programmes: list[ProgrammeSummaryResponse]

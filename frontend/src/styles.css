@@ -487,6 +487,147 @@ select {
   margin: 0 0 8px;
 }
 
+.assessmentPanel {
+  display: grid;
+  gap: 14px;
+}
+
+.assessmentIntro {
+  display: grid;
+  gap: 4px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #f1f6f0;
+}
+
+.assessmentIntro span {
+  color: #506058;
+}
+
+.assessmentProgress {
+  display: grid;
+  gap: 7px;
+}
+
+.assessmentProgress span {
+  color: #617067;
+  font-weight: 800;
+}
+
+.assessmentProgress div {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e2e8df;
+}
+
+.assessmentProgress i {
+  display: block;
+  height: 100%;
+  background: #126b4f;
+}
+
+.singleQuestionCard {
+  display: grid;
+  gap: 14px;
+  min-height: 380px;
+  padding: 16px;
+  border: 1px solid #e2e8df;
+  border-radius: 8px;
+  background: #fbfcfa;
+}
+
+.singleQuestionCard h3 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.tapOptionGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.tapOption {
+  min-height: 72px;
+  border: 1px solid #cbd4c7;
+  border-radius: 8px;
+  background: #fff;
+  color: #17201b;
+  cursor: pointer;
+  font-weight: 800;
+  text-align: left;
+  padding: 12px;
+}
+
+.tapOption.selected {
+  border-color: #126b4f;
+  background: #d9f3e7;
+  color: #126b4f;
+}
+
+.assessmentNav {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.careerResults {
+  display: grid;
+  gap: 12px;
+}
+
+.traitList,
+.relatedProgrammes div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.traitList span,
+.relatedProgrammes span {
+  display: inline-flex;
+  min-height: 28px;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0 10px;
+  background: #edf2ea;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.careerMatchList {
+  display: grid;
+  gap: 10px;
+}
+
+.careerCard {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid #e2e8df;
+  border-radius: 8px;
+  background: #fbfcfa;
+}
+
+.careerCard div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.careerCard p,
+.careerCard small {
+  margin: 0;
+  color: #506058;
+}
+
+.relatedProgrammes {
+  display: grid;
+  gap: 9px;
+}
+
 .diplomaStrip {
   margin-top: 18px;
   padding-top: 16px;
@@ -581,7 +722,8 @@ select {
 
   .filterGrid,
   .detailGrid,
-  .slotGrid {
+  .slotGrid,
+  .tapOptionGrid {
     grid-template-columns: 1fr;
   }
 

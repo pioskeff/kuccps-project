@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
 import { ArrowRight, GraduationCap, RefreshCcw } from "lucide-react";
-import { getAcademicProfile, getBasketRecommendation, getDiplomaProgrammes, getEligibleProgrammes, getProgrammeDetail, getSubjects } from "./api/client";
+import { getAcademicProfile, getAssessmentQuestions, getBasketRecommendation, getDiplomaProgrammes, getEligibleProgrammes, getProgrammeDetail, getSubjects, scoreAssessment } from "./api/client";
 import AcademicProfile from "./components/AcademicProfile.jsx";
 import BasketStrategy from "./components/BasketStrategy.jsx";
+import CareerAssessment from "./components/CareerAssessment.jsx";
 import GradeGrid from "./components/GradeGrid.jsx";
 import ProgrammeExplorer from "./components/ProgrammeExplorer.jsx";
 
@@ -29,6 +30,11 @@ export default function App() {
   const [basketRecommendation, setBasketRecommendation] = useState(null);
   const [basketLoading, setBasketLoading] = useState(false);
   const [basketError, setBasketError] = useState("");
+  const [assessmentQuestions, setAssessmentQuestions] = useState([]);
+  const [assessmentAnswers, setAssessmentAnswers] = useState({});
+  const [assessmentResult, setAssessmentResult] = useState(null);
+  const [assessmentLoading, setAssessmentLoading] = useState(false);
+  const [assessmentError, setAssessmentError] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
@@ -45,6 +51,12 @@ export default function App() {
     getDiplomaProgrammes({ limit: 20, query: "computer" })
       .then(setDiplomas)
       .catch(() => setDiplomas([]));
+  }, []);
+
+  useEffect(() => {
+    getAssessmentQuestions()
+      .then(setAssessmentQuestions)
+      .catch((err) => setAssessmentError(err.message));
   }, []);
 
   function updateGrade(code, grade) {
@@ -126,6 +138,23 @@ export default function App() {
     }
   }
 
+  function answerAssessment(questionId, optionId) {
+    setAssessmentAnswers((current) => ({ ...current, [questionId]: optionId }));
+    setAssessmentResult(null);
+  }
+
+  async function scoreCareerAssessment() {
+    setAssessmentLoading(true);
+    setAssessmentError("");
+    try {
+      setAssessmentResult(await scoreAssessment(assessmentAnswers));
+    } catch (err) {
+      setAssessmentError(err.message);
+    } finally {
+      setAssessmentLoading(false);
+    }
+  }
+
   useEffect(() => {
     checkProgrammes();
     // Run the initial calculation once the subject catalog arrives.
@@ -175,6 +204,15 @@ export default function App() {
             error={basketError}
             onRecommend={recommendBasket}
             onRemove={removeFromBasket}
+          />
+          <CareerAssessment
+            questions={assessmentQuestions}
+            answers={assessmentAnswers}
+            result={assessmentResult}
+            loading={assessmentLoading}
+            error={assessmentError}
+            onAnswer={answerAssessment}
+            onScore={scoreCareerAssessment}
           />
           <ProgrammeExplorer
             query={query}

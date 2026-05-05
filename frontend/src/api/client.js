@@ -72,6 +72,17 @@ export function getBasketRecommendation({ grades, programmeCodes }) {
   });
 }
 
+export function getAssessmentQuestions() {
+  return request("/api/assessment/questions");
+}
+
+export function scoreAssessment(answers) {
+  return request("/api/assessment/score", {
+    method: "POST",
+    body: JSON.stringify({ answers }),
+  });
+}
+
 export function getDiplomaProgrammes({ limit = 80, query = "" }) {
   const params = new URLSearchParams({ limit: String(limit) });
   if (query) params.set("query", query);

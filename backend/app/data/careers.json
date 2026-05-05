@@ -1,0 +1,100 @@
+[
+  {
+    "id": "software-engineering",
+    "title": "Software Engineering",
+    "description": "Builds applications, platforms, and digital systems for businesses, government, and global remote teams.",
+    "market_signal": "Rising demand in Kenya across fintech, SaaS, public-sector digitization, and remote work.",
+    "related_keywords": ["computer", "software", "information technology", "informatics", "data"],
+    "fit": {
+      "building": 3,
+      "analysis": 2,
+      "technology": 3,
+      "autonomy": 2,
+      "income": 2
+    }
+  },
+  {
+    "id": "healthcare",
+    "title": "Healthcare and Clinical Practice",
+    "description": "Works directly or indirectly in patient care, diagnostics, nursing, pharmacy, medicine, or public health.",
+    "market_signal": "Stable demand through hospitals, county health systems, NGOs, and private clinics.",
+    "related_keywords": ["medicine", "nursing", "pharmacy", "medical", "health", "clinical", "dental"],
+    "fit": {
+      "people": 3,
+      "service": 3,
+      "science": 3,
+      "structure": 2,
+      "impact": 3
+    }
+  },
+  {
+    "id": "engineering",
+    "title": "Engineering and Built Environment",
+    "description": "Designs, builds, and maintains infrastructure, machines, energy systems, buildings, and technical operations.",
+    "market_signal": "Strong but competitive demand tied to infrastructure, manufacturing, construction, and energy.",
+    "related_keywords": ["engineering", "architecture", "surveying", "construction", "technology", "mechanical", "electrical"],
+    "fit": {
+      "building": 3,
+      "math": 3,
+      "science": 2,
+      "fieldwork": 2,
+      "structure": 2
+    }
+  },
+  {
+    "id": "business",
+    "title": "Business, Finance, and Entrepreneurship",
+    "description": "Works in management, accounting, finance, marketing, logistics, procurement, or business creation.",
+    "market_signal": "Broad demand across SMEs, banks, logistics, retail, NGOs, and startups.",
+    "related_keywords": ["business", "commerce", "finance", "accounting", "procurement", "economics", "management"],
+    "fit": {
+      "business": 3,
+      "people": 2,
+      "income": 3,
+      "leadership": 2,
+      "analysis": 2
+    }
+  },
+  {
+    "id": "education",
+    "title": "Education and Human Development",
+    "description": "Teaches, mentors, designs learning, or supports children, youth, and communities.",
+    "market_signal": "Stable demand, especially with strong subject combinations and education technology exposure.",
+    "related_keywords": ["education", "teacher", "arts with education", "science with education", "early childhood"],
+    "fit": {
+      "people": 3,
+      "service": 3,
+      "communication": 3,
+      "stability": 2,
+      "impact": 2
+    }
+  },
+  {
+    "id": "media",
+    "title": "Media, Communication, and Design",
+    "description": "Creates content, designs messages, tells stories, manages brands, or works in journalism and digital media.",
+    "market_signal": "Growing opportunities for multi-skilled graduates in digital content, brand work, and communication.",
+    "related_keywords": ["journalism", "communication", "media", "design", "arts", "music", "film"],
+    "fit": {
+      "creative": 3,
+      "communication": 3,
+      "people": 2,
+      "autonomy": 2,
+      "impact": 1
+    }
+  },
+  {
+    "id": "environment",
+    "title": "Environment, Agriculture, and Sustainability",
+    "description": "Works on food systems, climate resilience, environmental management, agriculture, and natural resources.",
+    "market_signal": "Rising relevance through climate adaptation, agribusiness, conservation, and county-level development.",
+    "related_keywords": ["agriculture", "environment", "natural resource", "geography", "climate", "forestry", "food"],
+    "fit": {
+      "fieldwork": 3,
+      "science": 2,
+      "impact": 3,
+      "service": 2,
+      "building": 1
+    }
+  }
+]
