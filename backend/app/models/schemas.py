@@ -86,3 +86,22 @@ class EligibleProgrammesResponse(BaseModel):
     results: list[ProgrammeEligibilityResponse]
     total_considered: int
     total_returned: int
+
+
+class BasketRecommendRequest(GradeInput):
+    programme_codes: list[str] = Field(..., min_length=1, max_length=20)
+    mean_grade: str | None = None
+
+
+class BasketSlotResponse(BaseModel):
+    slot: Literal["stretch", "competitive", "realistic", "safety"]
+    programme: ProgrammeEligibilityResponse | None = None
+    rationale: str
+
+
+class BasketRecommendationResponse(BaseModel):
+    academic_profile: AcademicProfileResponse
+    slots: list[BasketSlotResponse]
+    risk_level: Literal["low", "balanced", "high", "incomplete"]
+    warnings: list[str] = Field(default_factory=list)
+    selected_count: int

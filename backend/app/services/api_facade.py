@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from .basket_strategy import build_basket_strategy
 from .cutoffs import latest_trend
 from .data_loader import find_degree_programme, load_degree_programmes, load_diploma_requirement_blocks, search_text_matches
 from .eligibility import evaluate_degree_programme
@@ -149,6 +150,56 @@ def evaluate_degree_programmes(
         "results": results,
         "total_considered": len(rows),
         "total_returned": len(results),
+    }
+
+
+def recommend_basket(grades: dict[str, str], programme_codes: list[str], mean_grade: str | None = None) -> dict:
+    academic_profile = build_academic_profile(grades)
+    selected = []
+    missing = []
+    seen_codes = []
+    for code in programme_codes:
+        if code not in seen_codes:
+            seen_codes.append(code)
+
+    for code in seen_codes:
+        row = find_degree_programme(code)
+        if row is None:
+            missing.append(code)
+            continue
+        requirements = from_extracted_subject_requirements(row.get("subject_requirements", []))
+        evaluation = evaluate_degree_programme(
+            grades,
+            requirements,
+            cutoff=row.get("cutoff_2024") or row.get("cutoff_2023"),
+            mean_grade=mean_grade or academic_profile["mean_grade_band"],
+        )
+        summary = degree_programme_summary(row)
+        cluster_score = evaluation.cluster_score
+        reasons = list(evaluation.reasons)
+        selected.append(
+            {
+                **summary,
+                "status": evaluation.status,
+                "reasons": reasons,
+                "explanation": _eligibility_explanation(evaluation.status, row, reasons),
+                "cluster_score": cluster_score.score if cluster_score else None,
+                "raw_cluster_points": cluster_score.raw_cluster_points if cluster_score else None,
+                "aggregate_points": cluster_score.aggregate_points if cluster_score else None,
+                "subjects_used": list(cluster_score.subjects_used) if cluster_score else list(evaluation.selected_subjects),
+            }
+        )
+
+    strategy = build_basket_strategy(selected)
+    warnings = list(strategy["warnings"])
+    if missing:
+        warnings.append(f"Programme codes not found: {', '.join(missing)}")
+    return {
+        "academic_profile": academic_profile,
+        "slots": strategy["slots"],
+        "risk_level": strategy["risk_level"],
+        "warnings": warnings,
+        "selected_count": strategy["selected_count"],
     }
 
 

@@ -2,13 +2,13 @@
   "degree": {
     "total_rows": 2122,
     "confidence_counts": {
-      "high": 1948,
-      "medium": 174,
+      "high": 2080,
+      "medium": 42,
       "low": 0
     },
     "warning_counts": {
       "requirements_not_found_in_old_pdf": 38,
-      "heuristic_institution_split": 137,
+      "heuristic_institution_split": 4,
       "requirements:heuristic_institution_split": 4,
       "requirements:requirements_text_not_parsed": 2
     },
@@ -17,12 +17,12 @@
   "degree_cutoffs": {
     "total_rows": 2122,
     "confidence_counts": {
-      "high": 1985,
-      "medium": 137,
+      "high": 2118,
+      "medium": 4,
       "low": 0
     },
     "warning_counts": {
-      "heuristic_institution_split": 137
+      "heuristic_institution_split": 4
     }
   },
   "diploma": {

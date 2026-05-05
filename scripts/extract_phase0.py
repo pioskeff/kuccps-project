@@ -253,6 +253,7 @@ def first_programme_index(words: list[str]) -> int | None:
 def split_institution_programme(before_cutoff: str) -> tuple[str | None, str | None, list[str]]:
     warnings = []
     before_cutoff = re.sub(r"(UNIVERSITY|COLLEGE|KENYA|TECHNOLOGY)(BACHELOR)", r"\1 \2", before_cutoff)
+    before_cutoff = re.sub(r"([A-Z])(?=BACHELOR)", r"\1 ", before_cutoff)
     words = before_cutoff.split()
     if len(words) < 2:
         return None, None, ["too_few_words_before_cutoff"]

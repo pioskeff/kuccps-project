@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowRight, ArrowUp, Info, Search, ShieldCheck, Target, X } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUp, Info, Plus, Search, ShieldCheck, Target, X } from "lucide-react";
 
 function statusLabel(status) {
   return status.replaceAll("_", " ");
@@ -17,6 +17,8 @@ export default function ProgrammeExplorer({
   selectedProgramme,
   onSelectProgramme,
   onCloseDetail,
+  basketCodes,
+  onToggleBasket,
 }) {
   const trendIcon = (direction) => {
     if (direction === "rising") return <ArrowUp size={15} />;
@@ -101,6 +103,14 @@ export default function ProgrammeExplorer({
                 {programme.cutoff_2024 !== null && <span>2024 cutoff {programme.cutoff_2024}</span>}
                 {programme.cutoff_2024 === null && programme.cutoff_2023 !== null && <span>2023 cutoff {programme.cutoff_2023}</span>}
                 {programme.cluster_score !== null && <span>score {programme.cluster_score}</span>}
+                <button
+                  className={`iconButton ${basketCodes.includes(programme.programme_code) ? "saved" : ""}`}
+                  type="button"
+                  onClick={() => onToggleBasket(programme)}
+                  aria-label={basketCodes.includes(programme.programme_code) ? "Remove from basket" : "Add to basket"}
+                >
+                  {basketCodes.includes(programme.programme_code) ? <X size={17} /> : <Plus size={17} />}
+                </button>
                 <button className="iconButton" type="button" onClick={() => onSelectProgramme(programme.programme_code)}>
                   <Info size={17} />
                 </button>

@@ -62,6 +62,16 @@ export function getProgrammeDetail(programmeCode) {
   return request(`/api/programmes/degree/${encodeURIComponent(programmeCode)}`);
 }
 
+export function getBasketRecommendation({ grades, programmeCodes }) {
+  return request("/api/basket/recommend", {
+    method: "POST",
+    body: JSON.stringify({
+      grades,
+      programme_codes: programmeCodes,
+    }),
+  });
+}
+
 export function getDiplomaProgrammes({ limit = 80, query = "" }) {
   const params = new URLSearchParams({ limit: String(limit) });
   if (query) params.set("query", query);

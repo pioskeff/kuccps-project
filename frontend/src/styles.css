@@ -380,6 +380,113 @@ select {
   cursor: pointer;
 }
 
+.iconButton.saved {
+  background: #126b4f;
+  border-color: #126b4f;
+  color: #fff;
+}
+
+.basketPanel {
+  display: grid;
+  gap: 12px;
+}
+
+.basketList {
+  display: grid;
+  gap: 8px;
+}
+
+.basketItem {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 36px;
+  gap: 10px;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #e2e8df;
+  border-radius: 6px;
+}
+
+.basketItem strong,
+.basketItem small {
+  display: block;
+}
+
+.basketItem small {
+  color: #617067;
+  margin-top: 3px;
+}
+
+.strategyBlock {
+  display: grid;
+  gap: 12px;
+}
+
+.riskBadge {
+  justify-self: start;
+  border-radius: 999px;
+  min-height: 30px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 12px;
+  font-weight: 900;
+  background: #edf2ea;
+}
+
+.riskBadge.high {
+  background: #ffe0e0;
+  color: #8a1d1d;
+}
+
+.riskBadge.balanced {
+  background: #d9f3e7;
+  color: #126b4f;
+}
+
+.riskBadge.low {
+  background: #fff2c7;
+  color: #7a5a08;
+}
+
+.warningList {
+  display: grid;
+  gap: 6px;
+}
+
+.warningList span {
+  padding: 9px;
+  border-radius: 6px;
+  background: #fff7df;
+  color: #6b520d;
+}
+
+.slotGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.slotCard {
+  min-height: 156px;
+  padding: 12px;
+  border: 1px solid #e2e8df;
+  border-radius: 8px;
+  background: #fbfcfa;
+}
+
+.slotCard h3 {
+  margin: 8px 0 4px;
+  font-size: 0.98rem;
+}
+
+.slotCard p,
+.slotCard small {
+  color: #506058;
+}
+
+.slotCard p {
+  margin: 0 0 8px;
+}
+
 .diplomaStrip {
   margin-top: 18px;
   padding-top: 16px;
@@ -473,7 +580,8 @@ select {
   }
 
   .filterGrid,
-  .detailGrid {
+  .detailGrid,
+  .slotGrid {
     grid-template-columns: 1fr;
   }
 

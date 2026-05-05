@@ -449,8 +449,8 @@
       "source_page": 1,
       "row_number": 1,
       "programme_code": "1063102",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF ARCHITECTURAL STUDIES/BACHELOR OF ARCHITECTURE",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF ARCHITECTURAL STUDIES/BACHELOR OF ARCHITECTURE",
       "cutoff_2024": 39.0,
       "cutoff_2023": 38.365,
       "cutoff_2022": 40.571,
@@ -503,10 +503,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "11063102TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF ARCHITECTURAL STUDIES/BACHELOR OF ARCHITECTURE39.26540.30341.07539.17640.57138.36539.0",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -761,8 +759,8 @@
       "source_page": 1,
       "row_number": 1,
       "programme_code": "1063103",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF QUANTITY SURVEYING",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF QUANTITY SURVEYING",
       "cutoff_2024": 34.0,
       "cutoff_2023": null,
       "cutoff_2022": null,
@@ -815,10 +813,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "11063103TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF QUANTITY SURVEYING - - - - - - 34.0",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -1751,8 +1747,8 @@
       "source_page": 1,
       "row_number": 21,
       "programme_code": "1480107",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF SCIENCE IN ACTUARIAL SCIENCE",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF SCIENCE IN ACTUARIAL SCIENCE",
       "cutoff_2024": 18.831,
       "cutoff_2023": 19.914,
       "cutoff_2022": 22.92,
@@ -1780,10 +1776,8 @@
       "raw_requirement_text": "MAT A(121):C+",
       "requirement_confidence": "high",
       "raw_text": "211480107CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF SCIENCE IN ACTUARIAL SCIENCE 30.83731.75325.17722.9219.91418.831-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -3069,8 +3063,8 @@
       "source_page": 2,
       "row_number": 385,
       "programme_code": "1480109",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF SCIENCE (MATHEMATICS)",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF SCIENCE (MATHEMATICS)",
       "cutoff_2024": 14.0,
       "cutoff_2023": 19.9,
       "cutoff_2022": 20.1,
@@ -3098,10 +3092,8 @@
       "raw_requirement_text": "MAT A(121):C+",
       "requirement_confidence": "high",
       "raw_text": "3851480109CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF SCIENCE (MATHEMATICS) 24.17824.90320.04820.119.914- -",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -3441,8 +3433,8 @@
       "source_page": 2,
       "row_number": 15,
       "programme_code": "1181109",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN MATHEMATICS",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF SCIENCE IN MATHEMATICS",
       "cutoff_2024": 18.831,
       "cutoff_2023": 19.914,
       "cutoff_2022": 20.1,
@@ -3470,10 +3462,8 @@
       "raw_requirement_text": "MAT A(121):C+ BACHELOR OF SCIENCE (INDUSTRIAL CHEMISTRY, WITH IT) BACHELOR OF SCIENCE (MATHEMATICAL SCIENCES, WITH IT) © Copyright 2025 Kenya Universities and Colleges Central Placement Service. - All Rights Reserved 2 of 78",
       "requirement_confidence": "high",
       "raw_text": "151181109UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN MATHEMATICS 24.25123.6420.04820.119.91418.831-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -4107,8 +4097,8 @@
       "source_page": 2,
       "row_number": 12,
       "programme_code": "1480111",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF SCIENCE IN BIOLOGY",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF SCIENCE IN BIOLOGY",
       "cutoff_2024": 15.683,
       "cutoff_2023": 16.974,
       "cutoff_2022": 17.459,
@@ -4156,18 +4146,16 @@
       "raw_requirement_text": "MAT A(121):C BIO(231):C+ CHE(233):C",
       "requirement_confidence": "high",
       "raw_text": "121480111CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF SCIENCE IN BIOLOGY 26.63324.80316.79117.45916.97415.683-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
       "source_page": 2,
       "row_number": 13,
       "programme_code": "1181111",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN BIOLOGY",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF SCIENCE IN BIOLOGY",
       "cutoff_2024": 15.683,
       "cutoff_2023": 16.974,
       "cutoff_2022": 17.459,
@@ -4215,10 +4203,8 @@
       "raw_requirement_text": "MAT A(121):C BIO(231):C+ CHE(233):C",
       "requirement_confidence": "high",
       "raw_text": "131181111UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN BIOLOGY 25.74425.67916.79117.45916.97415.683-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -4681,8 +4667,8 @@
       "source_page": 3,
       "row_number": 68,
       "programme_code": "1063112",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN BIOCHEMISTRY",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN BIOCHEMISTRY",
       "cutoff_2024": 15.683,
       "cutoff_2023": 16.974,
       "cutoff_2022": 17.459,
@@ -4730,10 +4716,8 @@
       "raw_requirement_text": "MAT A(121):C BIO(231):C+ CHE(233):C",
       "requirement_confidence": "high",
       "raw_text": "0681063112TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN BIOCHEMISTRY - 28.24726.72417.45916.97415.683-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -6704,8 +6688,8 @@
       "source_page": 3,
       "row_number": 813,
       "programme_code": "1063115",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN COMPUTER SCIENCE",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN COMPUTER SCIENCE",
       "cutoff_2024": 34.63,
       "cutoff_2023": 35.209,
       "cutoff_2022": 36.915,
@@ -6758,10 +6742,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "8131063115TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN COMPUTER SCIENCE - 32.52635.70636.53636.91535.20934.63",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -7016,8 +6998,8 @@
       "source_page": 3,
       "row_number": 18,
       "programme_code": "1480115",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF SCIENCE IN COMPUTER SCIENCE",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF SCIENCE IN COMPUTER SCIENCE",
       "cutoff_2024": 18.814,
       "cutoff_2023": 18.638,
       "cutoff_2022": 33.279,
@@ -7070,10 +7052,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "181480115CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF SCIENCE IN COMPUTER SCIENCE 29.90930.83232.81233.27918.63818.814-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -7514,8 +7494,8 @@
       "source_page": 3,
       "row_number": 926,
       "programme_code": "1196115",
-      "institution_name": "PRESBYTERIAN UNIVERSITY",
-      "programme_name": "OF EAST AFRICABACHELOR OF SCIENCE IN COMPUTER SCIENCE",
+      "institution_name": "PRESBYTERIAN UNIVERSITY OF EAST AFRICA",
+      "programme_name": "BACHELOR OF SCIENCE IN COMPUTER SCIENCE",
       "cutoff_2024": 18.814,
       "cutoff_2023": 18.638,
       "cutoff_2022": 23.0,
@@ -7568,10 +7548,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "9261196115PRESBYTERIAN UNIVERSITY OF EAST AFRICABACHELOR OF SCIENCE IN COMPUTER SCIENCE 24.07126.07919.48119.22318.63818.814-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -9104,8 +9082,8 @@
       "source_page": 4,
       "row_number": 453,
       "programme_code": "1063116",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN CIVIL ENGINEERING",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN CIVIL ENGINEERING",
       "cutoff_2024": 37.2,
       "cutoff_2023": 38.391,
       "cutoff_2022": 38.702,
@@ -9168,10 +9146,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ CHE(233):C+ ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "4531063116TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN CIVIL ENGINEERING 38.63240.07639.4436.84438.70238.39137.2",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -9854,8 +9830,8 @@
       "source_page": 4,
       "row_number": 1,
       "programme_code": "1063117",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN ELECTRICAL & ELECTRONIC ENGINEERING",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN ELECTRICAL & ELECTRONIC ENGINEERING",
       "cutoff_2024": 36.4,
       "cutoff_2023": 35.82,
       "cutoff_2022": 37.437,
@@ -9918,10 +9894,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ CHE(233):C+ ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "11063117TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN ELECTRICAL & ELECTRONIC ENGINEERING39.31339.78139.03437.04837.43735.8236.4",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -10648,8 +10622,8 @@
       "source_page": 4,
       "row_number": 2,
       "programme_code": "1063118",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN MECHANICAL ENGINEERING",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN MECHANICAL ENGINEERING",
       "cutoff_2024": 35.1,
       "cutoff_2023": 37.156,
       "cutoff_2022": 36.813,
@@ -10712,10 +10686,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ CHE(233):C+ ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "21063118TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN MECHANICAL ENGINEERING37.20438.22838.13134.40136.81337.15635.1",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -13139,8 +13111,8 @@
       "source_page": 5,
       "row_number": 811,
       "programme_code": "1181122",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN AGRICULTURE",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF SCIENCE IN AGRICULTURE",
       "cutoff_2024": 15.864,
       "cutoff_2023": 17.043,
       "cutoff_2022": 17.459,
@@ -13203,10 +13175,8 @@
       "raw_requirement_text": "BIO(231)/AGR(443):C+ CHE(233):C MAT A(121)/PHY(232)/GEO(312):C",
       "requirement_confidence": "high",
       "raw_text": "8111181122UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN AGRICULTURE - 26.44516.79117.45917.04315.864-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -14500,8 +14470,8 @@
       "source_page": 6,
       "row_number": 4,
       "programme_code": "1063124",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN FOOD TECHNOLOGY & QUALITY ASSURANCE",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN FOOD TECHNOLOGY & QUALITY ASSURANCE",
       "cutoff_2024": 15.864,
       "cutoff_2023": 43.0,
       "cutoff_2022": 17.0,
@@ -14539,10 +14509,8 @@
       "raw_requirement_text": "BIO(231)/AGR(443)/HSC(44 1):C CHE(233):C MAT A(121):C",
       "requirement_confidence": "high",
       "raw_text": "41063124TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN FOOD TECHNOLOGY & QUALITY ASSURANCE28.16528.99516.79117.45917.04315.864-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -15755,8 +15723,8 @@
       "source_page": 6,
       "row_number": 165,
       "programme_code": "1063131",
-      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF MEDICINE AND",
-      "programme_name": "BACHELOR OF SURGERY",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF MEDICINE AND BACHELOR OF SURGERY",
       "cutoff_2024": 43.7,
       "cutoff_2023": null,
       "cutoff_2022": null,
@@ -18149,8 +18117,8 @@
       "source_page": 7,
       "row_number": 25,
       "programme_code": "1480132",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF SCIENCE IN NURSING",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF SCIENCE IN NURSING",
       "cutoff_2024": 39.6,
       "cutoff_2023": 39.817,
       "cutoff_2022": 37.182,
@@ -18218,10 +18186,8 @@
       "raw_requirement_text": "BIO(231):C+ CHE(233):C+ MAT A(121)/PHY(232):C+ ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "251480132CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF SCIENCE IN NURSING 35.10637.75439.33440.47937.18239.81739.60",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -18459,8 +18425,8 @@
       "source_page": 7,
       "row_number": 429,
       "programme_code": "1196132",
-      "institution_name": "PRESBYTERIAN UNIVERSITY",
-      "programme_name": "OF EAST AFRICABACHELOR OF SCIENCE IN NURSING",
+      "institution_name": "PRESBYTERIAN UNIVERSITY OF EAST AFRICA",
+      "programme_name": "BACHELOR OF SCIENCE IN NURSING",
       "cutoff_2024": 36.67,
       "cutoff_2023": 35.386,
       "cutoff_2022": 27.25,
@@ -18528,18 +18494,16 @@
       "raw_requirement_text": "BIO(231):C+ CHE(233):C+ MAT A(121)/PHY(232):C+ ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "4291196132PRESBYTERIAN UNIVERSITY OF EAST AFRICABACHELOR OF SCIENCE IN NURSING 25.46533.42637.0138.22727.2535.38636.67",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
       "source_page": 7,
       "row_number": 130,
       "programme_code": "1192132",
-      "institution_name": "GREAT",
-      "programme_name": "LAKES UNIVERSITY OF KISUMUBACHELOR OF SCIENCE IN NURSING",
+      "institution_name": "GREAT LAKES UNIVERSITY OF KISUMU",
+      "programme_name": "BACHELOR OF SCIENCE IN NURSING",
       "cutoff_2024": 36.1,
       "cutoff_2023": 36.378,
       "cutoff_2022": 36.13,
@@ -18607,10 +18571,8 @@
       "raw_requirement_text": "BIO(231):C+ CHE(233):C+ MAT A(121)/PHY(232):C+ ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "1301192132GREAT LAKES UNIVERSITY OF KISUMUBACHELOR OF SCIENCE IN NURSING 31.131- 34.75437.39236.1336.37836.1",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -19415,8 +19377,8 @@
       "source_page": 7,
       "row_number": 9,
       "programme_code": "1066133",
-      "institution_name": "MANAGEMENT UNIVERSITY",
-      "programme_name": "OF AFRICABACHELOR OF COMMERCE",
+      "institution_name": "MANAGEMENT UNIVERSITY OF AFRICA",
+      "programme_name": "BACHELOR OF COMMERCE",
       "cutoff_2024": 21.375,
       "cutoff_2023": 21.444,
       "cutoff_2022": 22.544,
@@ -19449,18 +19411,16 @@
       "raw_requirement_text": "MAT A(121)/MAT B(122):C",
       "requirement_confidence": "high",
       "raw_text": "91066133MANAGEMENT UNIVERSITY OF AFRICABACHELOR OF COMMERCE 24.00923.73722.36122.54421.44421.375-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
       "source_page": 7,
       "row_number": 10,
       "programme_code": "1063133",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF COMMERCE",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF COMMERCE",
       "cutoff_2024": 21.375,
       "cutoff_2023": 44.0,
       "cutoff_2022": 21.4,
@@ -19493,10 +19453,8 @@
       "raw_requirement_text": "MAT A(121)/MAT B(122):C",
       "requirement_confidence": "high",
       "raw_text": "101063133TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF COMMERCE 29.38331.86330.20529.99221.44421.375-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -19993,8 +19951,8 @@
       "source_page": 7,
       "row_number": 23,
       "programme_code": "1480133",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF COMMERCE",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF COMMERCE",
       "cutoff_2024": 21.375,
       "cutoff_2023": 21.444,
       "cutoff_2022": 22.544,
@@ -20027,10 +19985,8 @@
       "raw_requirement_text": "MAT A(121)/MAT B(122):C",
       "requirement_confidence": "high",
       "raw_text": "231480133CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF COMMERCE 26.42428.66124.01622.54421.44421.375-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -21619,8 +21575,8 @@
       "source_page": 8,
       "row_number": 915,
       "programme_code": "1480134",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF LAWS (LLB)",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF LAWS (LLB)",
       "cutoff_2024": 36.0,
       "cutoff_2023": 36.807,
       "cutoff_2022": 33.856,
@@ -21653,10 +21609,8 @@
       "raw_requirement_text": "ENG(101)/KIS(102):B",
       "requirement_confidence": "high",
       "raw_text": "9151480134CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF LAWS (LLB) 36.02238.46939.89240.09733.85636.80736.",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -22489,8 +22443,8 @@
       "source_page": 8,
       "row_number": 515,
       "programme_code": "1066135",
-      "institution_name": "MANAGEMENT UNIVERSITY",
-      "programme_name": "OF AFRICABACHELOR OF EDUCATION ARTS",
+      "institution_name": "MANAGEMENT UNIVERSITY OF AFRICA",
+      "programme_name": "BACHELOR OF EDUCATION ARTS",
       "cutoff_2024": 22.358,
       "cutoff_2023": 36.0,
       "cutoff_2022": 22.6,
@@ -22528,10 +22482,8 @@
       "raw_requirement_text": "HAG(311)/GEO(312)/CRE(3 13)/IRE(314)/HRE(315)/SEE (316)/ENG(101)/KIS(102)/ MAT A(121)/MAT B(122)/HSC(441)/ARD(442) /CMP(451)/FRE(501)/GER( 502)/ARB(503)/KSL(504)/M UC(511)/ACC(561)/COM(5 62)/BST(565):C+ HAG(311)/GEO(312)/CRE(3 13)/IRE(314)/HRE(315)/SEE( 316)/ENG(101)/KIS(102)/M AT A(121)/MAT B(122)/HSC(441)/ARD(442) /CMP(451)/FRE(501)/GER(5 02)/ARB(503)/KSL(504)/MU C(511)/ACC(561)/COM(562 )/BST(565):C+",
       "requirement_confidence": "high",
       "raw_text": "5151066135MANAGEMENT UNIVERSITY OF AFRICABACHELOR OF EDUCATION ARTS - - 23.92522.63622.358- -",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -22970,8 +22922,8 @@
       "source_page": 8,
       "row_number": 926,
       "programme_code": "1480135",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF EDUCATION (ARTS)",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF EDUCATION (ARTS)",
       "cutoff_2024": 24.55,
       "cutoff_2023": 22.986,
       "cutoff_2022": 22.358,
@@ -23009,10 +22961,8 @@
       "raw_requirement_text": "HAG(311)/GEO(312)/CRE(3 13)/IRE(314)/HRE(315)/SEE (316)/ENG(101)/KIS(102)/ MAT A(121)/MAT B(122)/HSC(441)/ARD(442) /CMP(451)/FRE(501)/GER( 502)/ARB(503)/KSL(504)/M UC(511)/ACC(561)/COM(5 62)/BST(565):C+ HAG(311)/GEO(312)/CRE(3 13)/IRE(314)/HRE(315)/SEE( 316)/ENG(101)/KIS(102)/M AT A(121)/MAT B(122)/HSC(441)/ARD(442) /CMP(451)/FRE(501)/GER(5 02)/ARB(503)/KSL(504)/MU C(511)/ACC(561)/COM(562 )/BST(565):C+ © Copyright 2025 Kenya Universities and Colleges Central Placement Service. - All Rights Reserved 16 of 78",
       "requirement_confidence": "high",
       "raw_text": "9261480135CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF EDUCATION (ARTS) 26.7128.95628.92728.64222.35822.98624.55",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -23348,8 +23298,8 @@
       "source_page": 9,
       "row_number": 34,
       "programme_code": "1196135",
-      "institution_name": "PRESBYTERIAN UNIVERSITY",
-      "programme_name": "OF EAST AFRICABACHELOR OF EDUCATION (ARTS)",
+      "institution_name": "PRESBYTERIAN UNIVERSITY OF EAST AFRICA",
+      "programme_name": "BACHELOR OF EDUCATION (ARTS)",
       "cutoff_2024": 21.858,
       "cutoff_2023": 22.358,
       "cutoff_2022": 23.925,
@@ -23387,18 +23337,16 @@
       "raw_requirement_text": "HAG(311)/GEO(312)/CRE(3 13)/IRE(314)/HRE(315)/SEE (316)/ENG(101)/KIS(102)/ MAT A(121)/MAT B(122)/HSC(441)/ARD(442) /CMP(451)/FRE(501)/GER( 502)/ARB(503)/KSL(504)/M UC(511)/ACC(561)/COM(5 62)/BST(565):C+ HAG(311)/GEO(312)/CRE(3 13)/IRE(314)/HRE(315)/SEE( 316)/ENG(101)/KIS(102)/M AT A(121)/MAT B(122)/HSC(441)/ARD(442) /CMP(451)/FRE(501)/GER(5 02)/ARB(503)/KSL(504)/MU C(511)/ACC(561)/COM(562 )/BST(565):C+",
       "requirement_confidence": "high",
       "raw_text": "341196135PRESBYTERIAN UNIVERSITY OF EAST AFRICABACHELOR OF EDUCATION (ARTS) 23.96324.03725.85423.92522.35821.858-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
       "source_page": 9,
       "row_number": 35,
       "programme_code": "1192135",
-      "institution_name": "GREAT",
-      "programme_name": "LAKES UNIVERSITY OF KISUMUBACHELOR OF EDUCATION (ARTS)",
+      "institution_name": "GREAT LAKES UNIVERSITY OF KISUMU",
+      "programme_name": "BACHELOR OF EDUCATION (ARTS)",
       "cutoff_2024": 22.99,
       "cutoff_2023": 23.897,
       "cutoff_2022": 22.358,
@@ -23436,18 +23384,16 @@
       "raw_requirement_text": "HAG(311)/GEO(312)/CRE(3 13)/IRE(314)/HRE(315)/SEE (316)/ENG(101)/KIS(102)/ MAT A(121)/MAT B(122)/HSC(441)/ARD(442) /CMP(451)/FRE(501)/GER( 502)/ARB(503)/KSL(504)/M UC(511)/ACC(561)/COM(5 62)/BST(565):C+ HAG(311)/GEO(312)/CRE(3 13)/IRE(314)/HRE(315)/SEE( 316)/ENG(101)/KIS(102)/M AT A(121)/MAT B(122)/HSC(441)/ARD(442) /CMP(451)/FRE(501)/GER(5 02)/ARB(503)/KSL(504)/MU C(511)/ACC(561)/COM(562 )/BST(565):C+",
       "requirement_confidence": "high",
       "raw_text": "351192135GREAT LAKES UNIVERSITY OF KISUMUBACHELOR OF EDUCATION (ARTS) 23.95- 23.23223.65522.35823.89722.99",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
       "source_page": 9,
       "row_number": 436,
       "programme_code": "1181135",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF EDUCATION (ARTS)",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF EDUCATION (ARTS)",
       "cutoff_2024": 22.93,
       "cutoff_2023": 23.471,
       "cutoff_2022": 22.358,
@@ -23485,10 +23431,8 @@
       "raw_requirement_text": "HAG(311)/GEO(312)/CRE(3 13)/IRE(314)/HRE(315)/SEE (316)/ENG(101)/KIS(102)/ MAT A(121)/MAT B(122)/HSC(441)/ARD(442) /CMP(451)/FRE(501)/GER( 502)/ARB(503)/KSL(504)/M UC(511)/ACC(561)/COM(5 62)/BST(565):C+ HAG(311)/GEO(312)/CRE(3 13)/IRE(314)/HRE(315)/SEE( 316)/ENG(101)/KIS(102)/M AT A(121)/MAT B(122)/HSC(441)/ARD(442) /CMP(451)/FRE(501)/GER(5 02)/ARB(503)/KSL(504)/MU C(511)/ACC(561)/COM(562 )/BST(565):C+",
       "requirement_confidence": "high",
       "raw_text": "4361181135UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF EDUCATION (ARTS) 23.99927.78728.90624.7922.35823.47122.93",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -25925,8 +25869,8 @@
       "source_page": 10,
       "row_number": 20,
       "programme_code": "1480137",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF EDUCATION (SCIENCE)",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF EDUCATION (SCIENCE)",
       "cutoff_2024": 23.601,
       "cutoff_2023": 22.358,
       "cutoff_2022": 25.245,
@@ -25964,10 +25908,8 @@
       "raw_requirement_text": "BIO(231)/PHY(232)/CHE(23 3)/MAT A(121):C+ BIO(231)/PHY(232)/CHE(23 3)/MAT A(121):C+",
       "requirement_confidence": "high",
       "raw_text": "201480137CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF EDUCATION (SCIENCE) 28.23531.32231.53725.24522.35823.601-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -26350,8 +26292,8 @@
       "source_page": 10,
       "row_number": 329,
       "programme_code": "1196137",
-      "institution_name": "PRESBYTERIAN UNIVERSITY",
-      "programme_name": "OF EAST AFRICABACHELOR OF EDUCATION (SCIENCE)",
+      "institution_name": "PRESBYTERIAN UNIVERSITY OF EAST AFRICA",
+      "programme_name": "BACHELOR OF EDUCATION (SCIENCE)",
       "cutoff_2024": 21.858,
       "cutoff_2023": 22.358,
       "cutoff_2022": 22.636,
@@ -26389,18 +26331,16 @@
       "raw_requirement_text": "BIO(231)/PHY(232)/CHE(23 3)/MAT A(121):C+ BIO(231)/PHY(232)/CHE(23 3)/MAT A(121):C+",
       "requirement_confidence": "high",
       "raw_text": "3291196137PRESBYTERIAN UNIVERSITY OF EAST AFRICABACHELOR OF EDUCATION (SCIENCE) 24.61924.54927.85222.63622.35821.858-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
       "source_page": 10,
       "row_number": 30,
       "programme_code": "1181137",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF EDUCATION (SCIENCE)",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF EDUCATION (SCIENCE)",
       "cutoff_2024": 23.598,
       "cutoff_2023": 22.358,
       "cutoff_2022": 25.522,
@@ -26438,10 +26378,8 @@
       "raw_requirement_text": "BIO(231)/PHY(232)/CHE(23 3)/MAT A(121):C+ BIO(231)/PHY(232)/CHE(23 3)/MAT A(121):C+",
       "requirement_confidence": "high",
       "raw_text": "301181137UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF EDUCATION (SCIENCE) 25.6330.95132.03625.52222.35823.598-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -27160,8 +27098,8 @@
       "source_page": 10,
       "row_number": 862,
       "programme_code": "1480144",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF ARTS (SOCIAL WORK)",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF ARTS (SOCIAL WORK)",
       "cutoff_2024": 22.449,
       "cutoff_2023": 22.916,
       "cutoff_2022": 22.926,
@@ -27178,10 +27116,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "8621480144CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF ARTS (SOCIAL WORK) 25.47824.48323.84522.92622.91622.449-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -28500,8 +28436,8 @@
       "source_page": 11,
       "row_number": 5,
       "programme_code": "1063150",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN INFORMATION SCIENCE",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN INFORMATION SCIENCE",
       "cutoff_2024": 21.375,
       "cutoff_2023": 21.444,
       "cutoff_2022": 44.0,
@@ -28534,10 +28470,8 @@
       "raw_requirement_text": "MAT A(121)/MAT B(122):C",
       "requirement_confidence": "high",
       "raw_text": "51063150TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN INFORMATION SCIENCE 24.6524.37122.36122.54421.44421.375-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -29664,8 +29598,8 @@
       "source_page": 11,
       "row_number": 21,
       "programme_code": "1181151",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF BUSINESS ADMINISTRATION IN MANAGEMENT",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF BUSINESS ADMINISTRATION IN MANAGEMENT",
       "cutoff_2024": 21.375,
       "cutoff_2023": 21.444,
       "cutoff_2022": 44.0,
@@ -29698,10 +29632,8 @@
       "raw_requirement_text": "MAT A(121)/MAT B(122):C",
       "requirement_confidence": "high",
       "raw_text": "211181151UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF BUSINESS ADMINISTRATION IN MANAGEMENT25.25424.69422.36122.54421.44421.375-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -29834,8 +29766,8 @@
       "source_page": 11,
       "row_number": 3,
       "programme_code": "1063153",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR IN BUSINESS ADMINISTRATION",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR IN BUSINESS ADMINISTRATION",
       "cutoff_2024": 21.375,
       "cutoff_2023": 21.444,
       "cutoff_2022": 22.544,
@@ -29868,10 +29800,8 @@
       "raw_requirement_text": "MAT A(121)/MAT B(122):C",
       "requirement_confidence": "high",
       "raw_text": "31063153TECHNICAL UNIVERSITY OF MOMBASABACHELOR IN BUSINESS ADMINISTRATION 23.94625.47224.30222.54421.44421.375-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -30172,8 +30102,8 @@
       "source_page": 11,
       "row_number": 11,
       "programme_code": "1181153",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR IN BUSINESS ADMINISTRATION IN MARKETING",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR IN BUSINESS ADMINISTRATION IN MARKETING",
       "cutoff_2024": 21.375,
       "cutoff_2023": 21.444,
       "cutoff_2022": 22.544,
@@ -30206,10 +30136,8 @@
       "raw_requirement_text": "MAT A(121)/MAT B(122):C",
       "requirement_confidence": "high",
       "raw_text": "111181153UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR IN BUSINESS ADMINISTRATION IN MARKETING24.735 25 22.36122.54421.44421.375- BACHELOR OF BUSINESS AND MANAGEMENT BACHELOR OF SCIENCE (INFORMATION SCIENCE) BACHELOR OF SECRETARIAL MANAGEMENT AND ADMINISTRATION BACHELOR IN BUSINESS ADMINISTRATION",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -30258,8 +30186,8 @@
       "source_page": 12,
       "row_number": 13,
       "programme_code": "1196153",
-      "institution_name": "PRESBYTERIAN UNIVERSITY",
-      "programme_name": "OF EAST AFRICABACHELOR OF BUSINESS ADMINISTRATION",
+      "institution_name": "PRESBYTERIAN UNIVERSITY OF EAST AFRICA",
+      "programme_name": "BACHELOR OF BUSINESS ADMINISTRATION",
       "cutoff_2024": 21.375,
       "cutoff_2023": 21.444,
       "cutoff_2022": 22.544,
@@ -30292,10 +30220,8 @@
       "raw_requirement_text": "MAT A(121)/MAT B(122):C",
       "requirement_confidence": "high",
       "raw_text": "131196153PRESBYTERIAN UNIVERSITY OF EAST AFRICABACHELOR OF BUSINESS ADMINISTRATION 25.43323.76922.36122.54421.44421.375-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -30344,8 +30270,8 @@
       "source_page": 12,
       "row_number": 1,
       "programme_code": "1063154",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF BUSINESS AND OFFICE MANAGEMENT",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF BUSINESS AND OFFICE MANAGEMENT",
       "cutoff_2024": 21.375,
       "cutoff_2023": 21.444,
       "cutoff_2022": 22.544,
@@ -30378,18 +30304,16 @@
       "raw_requirement_text": "MAT A(121)/MAT B(122):C",
       "requirement_confidence": "high",
       "raw_text": "11063154TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF BUSINESS AND OFFICE MANAGEMENT24.53723.31324.22822.54421.44421.375-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
       "source_page": 12,
       "row_number": 2,
       "programme_code": "1181154",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF BUSINESS ADMINISTRATION IN OFFICE ADMINISTRATION",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF BUSINESS ADMINISTRATION IN OFFICE ADMINISTRATION",
       "cutoff_2024": 21.375,
       "cutoff_2023": 21.444,
       "cutoff_2022": 44.0,
@@ -30422,10 +30346,8 @@
       "raw_requirement_text": "MAT A(121)/MAT B(122):C",
       "requirement_confidence": "high",
       "raw_text": "21181154UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF BUSINESS ADMINISTRATION IN OFFICE ADMINISTRATION24.77624.75922.36122.54421.44421.375-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -31056,8 +30978,8 @@
       "source_page": 12,
       "row_number": 1,
       "programme_code": "1063157",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN TOURISM MANAGEMENT",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN TOURISM MANAGEMENT",
       "cutoff_2024": 25.5,
       "cutoff_2023": 23.801,
       "cutoff_2022": 26.594,
@@ -31074,10 +30996,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "11063157TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN TOURISM MANAGEMENT 24.58724.63622.36127.02926.59423.80125.5",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -31500,8 +31420,8 @@
       "source_page": 12,
       "row_number": 364,
       "programme_code": "1063158",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF TECHNOLOGY IN INFORMATION & COMMUNICATION TECHNOLOGY",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF TECHNOLOGY IN INFORMATION & COMMUNICATION TECHNOLOGY",
       "cutoff_2024": 26.9,
       "cutoff_2023": 26.749,
       "cutoff_2022": 25.451,
@@ -31544,10 +31464,8 @@
       "raw_requirement_text": "MAT A(121):C ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "3641063158TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF TECHNOLOGY IN INFORMATION & COMMUNICATION TECHNOLOGY22.61826.76428.89827.66325.45126.74926.9",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -31769,8 +31687,8 @@
       "source_page": 12,
       "row_number": 4,
       "programme_code": "1181161",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF ARTS (MUSIC)",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF ARTS (MUSIC)",
       "cutoff_2024": 23.417,
       "cutoff_2023": 29.0,
       "cutoff_2022": 22.8,
@@ -31798,10 +31716,8 @@
       "raw_requirement_text": "MUC(511):C+",
       "requirement_confidence": "high",
       "raw_text": "41181161UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF ARTS (MUSIC) 34.58824.27423.6423.0722.82923.417-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -33558,8 +33474,8 @@
       "source_page": 13,
       "row_number": 1,
       "programme_code": "1063177",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF BROADCAST JOURNALISM",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF BROADCAST JOURNALISM",
       "cutoff_2024": 26.8,
       "cutoff_2023": 24.24,
       "cutoff_2022": 30.15,
@@ -33592,10 +33508,8 @@
       "raw_requirement_text": "ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "11063177TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF BROADCAST JOURNALISM 28.51329.5630.69430.69430.1524.24 26.8",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -33978,8 +33892,8 @@
       "source_page": 13,
       "row_number": 899,
       "programme_code": "1196180",
-      "institution_name": "PRESBYTERIAN UNIVERSITY",
-      "programme_name": "OF EAST AFRICABACHELOR OF EDUCATION (EARLY CHILDHOOD EDUCATION)",
+      "institution_name": "PRESBYTERIAN UNIVERSITY OF EAST AFRICA",
+      "programme_name": "BACHELOR OF EDUCATION (EARLY CHILDHOOD EDUCATION)",
       "cutoff_2024": 21.858,
       "cutoff_2023": 22.358,
       "cutoff_2022": 22.636,
@@ -34017,10 +33931,8 @@
       "raw_requirement_text": "HAG(311)/GEO(312)/CRE(3 13)/IRE(314)/HRE(315)/SEE (316)/ENG(101)/KIS(102)/ MAT A(121)/MAT B(122)/HSC(441)/ARD(442) /CMP(451)/FRE(501)/GER( 502)/ARB(503)/KSL(504)/M UC(511)/ACC(561)/COM(5 62)/BST(565):C+ HAG(311)/GEO(312)/CRE(3 13)/IRE(314)/HRE(315)/SEE( 316)/ENG(101)/KIS(102)/M AT A(121)/MAT B(122)/HSC(441)/ARD(442) /CMP(451)/FRE(501)/GER(5 02)/ARB(503)/KSL(504)/MU C(511)/ACC(561)/COM(562 )/BST(565):C+ © Copyright 2025 Kenya Universities and Colleges Central Placement Service. - All Rights Reserved 29 of 78",
       "requirement_confidence": "high",
       "raw_text": "8991196180PRESBYTERIAN UNIVERSITY OF EAST AFRICABACHELOR OF EDUCATION (EARLY CHILDHOOD EDUCATION)24.43524.59425.91422.63622.35821.858-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -34586,8 +34498,8 @@
       "source_page": 14,
       "row_number": 442,
       "programme_code": "1063181",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF JOURNALISM & MASS COMMUNICATION",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF JOURNALISM & MASS COMMUNICATION",
       "cutoff_2024": 27.8,
       "cutoff_2023": 29.885,
       "cutoff_2022": 32.201,
@@ -34620,10 +34532,8 @@
       "raw_requirement_text": "ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "4421063181TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF JOURNALISM & MASS COMMUNICATION30.51732.53332.94532.70332.20129.88527.8",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -37476,8 +37386,8 @@
       "source_page": 15,
       "row_number": 655,
       "programme_code": "1063189",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE (HUMAN RESOURCE MANAGEMENT)",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE (HUMAN RESOURCE MANAGEMENT)",
       "cutoff_2024": 28.4,
       "cutoff_2023": null,
       "cutoff_2022": null,
@@ -37494,10 +37404,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "6551063189TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE (HUMAN RESOURCE MANAGEMENT)- - - - - - 28.4",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -38946,8 +38854,8 @@
       "source_page": 15,
       "row_number": 916,
       "programme_code": "1181195",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN BIOMEDICAL SCIENCES & TECHNOLOGY",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF SCIENCE IN BIOMEDICAL SCIENCES & TECHNOLOGY",
       "cutoff_2024": 24.733,
       "cutoff_2023": 43.0,
       "cutoff_2022": 17.0,
@@ -38990,10 +38898,8 @@
       "raw_requirement_text": "BIO(231):C+ MAT A(121)/PHY(232):C+",
       "requirement_confidence": "high",
       "raw_text": "9161181195UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN BIOMEDICAL SCIENCES & TECHNOLOGY- - - - 17.04324.733-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -40001,8 +39907,8 @@
       "source_page": 15,
       "row_number": 914,
       "programme_code": "1181194",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN MEDICAL LABORATORY SCIENCES",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF SCIENCE IN MEDICAL LABORATORY SCIENCES",
       "cutoff_2024": 31.76,
       "cutoff_2023": 30.11,
       "cutoff_2022": 28.532,
@@ -40070,10 +39976,8 @@
       "raw_requirement_text": "BIO(231):C+ CHE(233):C+ MAT A(121)/PHY(232):C+ ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "9141181194UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN MEDICAL LABORATORY SCIENCES27.22532.99835.71736.25728.53230.1131.76",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -40388,8 +40292,8 @@
       "source_page": 15,
       "row_number": 384,
       "programme_code": "1196196",
-      "institution_name": "PRESBYTERIAN UNIVERSITY",
-      "programme_name": "OF EAST AFRICABACHELOR OF SCIENCE IN OCCUPATIONAL THERAPY",
+      "institution_name": "PRESBYTERIAN UNIVERSITY OF EAST AFRICA",
+      "programme_name": "BACHELOR OF SCIENCE IN OCCUPATIONAL THERAPY",
       "cutoff_2024": 15.864,
       "cutoff_2023": 17.043,
       "cutoff_2022": 17.459,
@@ -40457,10 +40361,8 @@
       "raw_requirement_text": "BIO(231):C CHE(233):C MAT A(121)/PHY(232):C ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "3841196196PRESBYTERIAN UNIVERSITY OF EAST AFRICABACHELOR OF SCIENCE IN OCCUPATIONAL THERAPY 27.70631.92233.2917.45917.04315.864- BACHELOR OF SCIENCE (BIOMEDICAL SCIENCE AND TECHNOLOGY) BACHELOR OF SCIENCE (FOOD NUTRITION & DIETETICS) BACHELOR OF SCIENCE (MEDICAL LABORATORY SCIENCES) BACHELOR OF ARTS (ECONOMICS & SOCIOLOGY) BACHELOR OF SCIENCE (OCCUPATIONAL HEALTH & SAFETY)",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -40987,8 +40889,8 @@
       "source_page": 16,
       "row_number": 7,
       "programme_code": "1480199",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF ECONOMICS & STATISTICS",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF ECONOMICS & STATISTICS",
       "cutoff_2024": 18.831,
       "cutoff_2023": 14.0,
       "cutoff_2022": 19.9,
@@ -41031,10 +40933,8 @@
       "raw_requirement_text": "MAT A(121):C+ ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "71480199CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF ECONOMICS & STATISTICS - - - - 19.91418.831-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -44274,8 +44174,8 @@
       "source_page": 17,
       "row_number": 5,
       "programme_code": "1181217",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE (FASHION DESIGN AND TEXTILE TECHNOLOGY)",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF SCIENCE (FASHION DESIGN AND TEXTILE TECHNOLOGY)",
       "cutoff_2024": 15.864,
       "cutoff_2023": 17.388,
       "cutoff_2022": 17.459,
@@ -44303,10 +44203,8 @@
       "raw_requirement_text": "CHE(233):C",
       "requirement_confidence": "high",
       "raw_text": "51181217UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE (FASHION DESIGN AND TEXTILE TECHNOLOGY)21.89921.99321.43917.45917.38815.864-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -44669,8 +44567,8 @@
       "source_page": 17,
       "row_number": 919,
       "programme_code": "1196221",
-      "institution_name": "PRESBYTERIAN UNIVERSITY",
-      "programme_name": "OF EAST AFRICABACHELOR OF SCIENCE (HOSPITALITY & TOURISM MANAGEMENT)",
+      "institution_name": "PRESBYTERIAN UNIVERSITY OF EAST AFRICA",
+      "programme_name": "BACHELOR OF SCIENCE (HOSPITALITY & TOURISM MANAGEMENT)",
       "cutoff_2024": 21.375,
       "cutoff_2023": 21.444,
       "cutoff_2022": 44.0,
@@ -44687,9 +44585,8 @@
       "raw_requirement_text": "BACHELOR OF SCIENCE (APPAREL & FASHION TECHNOLOGY) BACHELOR OF HOSPITALITY AND TOURISM MANAGEMENT BACHELOR OF SCIENCE ( AGRICULTURAL ECONOMICS, WITH IT) © Copyright 2025 Kenya Universities and Colleges Central Placement Service. - All Rights Reserved 37 of 78",
       "requirement_confidence": "medium",
       "raw_text": "9191196221PRESBYTERIAN UNIVERSITY OF EAST AFRICABACHELOR OF SCIENCE (HOSPITALITY & TOURISM MANAGEMENT)25.26824.74922.36122.54421.44421.375-",
-      "confidence": "medium",
+      "confidence": "high",
       "warnings": [
-        "heuristic_institution_split",
         "requirements:requirements_text_not_parsed"
       ]
     },
@@ -45924,8 +45821,8 @@
       "source_page": 18,
       "row_number": 477,
       "programme_code": "1063232",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN INFORMATION TECHNOLOGY",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN INFORMATION TECHNOLOGY",
       "cutoff_2024": 29.0,
       "cutoff_2023": 29.323,
       "cutoff_2022": 31.706,
@@ -45968,10 +45865,8 @@
       "raw_requirement_text": "MAT A(121):C ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "4771063232TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN INFORMATION TECHNOLOGY26.39329.60930.75530.55231.70629.32329.0",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -46550,8 +46445,8 @@
       "source_page": 18,
       "row_number": 219,
       "programme_code": "1192232",
-      "institution_name": "GREAT",
-      "programme_name": "LAKES UNIVERSITY OF KISUMUBACHELOR OF SCIENCE IN INFORMATION TECHNOLOGY",
+      "institution_name": "GREAT LAKES UNIVERSITY OF KISUMU",
+      "programme_name": "BACHELOR OF SCIENCE IN INFORMATION TECHNOLOGY",
       "cutoff_2024": 18.814,
       "cutoff_2023": 18.638,
       "cutoff_2022": 23.0,
@@ -46594,10 +46489,8 @@
       "raw_requirement_text": "MAT A(121):C ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "2191192232GREAT LAKES UNIVERSITY OF KISUMUBACHELOR OF SCIENCE IN INFORMATION TECHNOLOGY22.681- 22.8419.22318.63818.814-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -47386,8 +47279,8 @@
       "source_page": 19,
       "row_number": 6,
       "programme_code": "1480233",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF SCIENCE IN LIBRARY AND INFORMATION SCIENCE",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF SCIENCE IN LIBRARY AND INFORMATION SCIENCE",
       "cutoff_2024": 21.375,
       "cutoff_2023": 21.444,
       "cutoff_2022": 22.544,
@@ -47420,10 +47313,8 @@
       "raw_requirement_text": "MAT A(121)/MAT B(122):C",
       "requirement_confidence": "high",
       "raw_text": "61480233CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF SCIENCE IN LIBRARY AND INFORMATION SCIENCE25.32425.10222.36122.54421.44421.375-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -48478,8 +48369,8 @@
       "source_page": 19,
       "row_number": 3,
       "programme_code": "1181242",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF ARTS IN JOURNALISM AND MASS COMMUNICATION",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF ARTS IN JOURNALISM AND MASS COMMUNICATION",
       "cutoff_2024": 22.449,
       "cutoff_2023": 22.916,
       "cutoff_2022": 27.961,
@@ -48512,18 +48403,16 @@
       "raw_requirement_text": "ENG(101)/KIS(102):C+ BACHELOR OF ARTS IN MASS COMMUNICATION BACHELOR OF SCIENCE (COMMUNITY DEVELOPMENT) BACHELOR OF TRAVEL & TOURS OPERATIONS MANAGEMENT BACHELOR OF SCIENCE (COMMUNITY DEVELOPMENT AND ENVIRONMENT) BACHELOR OF PSYCHOLOGY BACHELOR OF INTERNATIONAL TOURISM MANAGEMENT BACHELOR OF SCIENCE IN MECHATRONIC ENGINEERING BACHELOR OF ARTS (PSYCHOLOGY) BACHELOR OF INFORMATION TECHNOLOGY © Copyright 2025 Kenya Universities and Colleges Central Placement Service. - All Rights Reserved 40 of 78",
       "requirement_confidence": "high",
       "raw_text": "31181242UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF ARTS IN JOURNALISM AND MASS COMMUNICATION- 24.66628.83227.96122.91622.449-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
       "source_page": 19,
       "row_number": 4,
       "programme_code": "1196242",
-      "institution_name": "PRESBYTERIAN UNIVERSITY",
-      "programme_name": "OF EAST AFRICABACHELOR OF ARTS IN MASS COMMUNICATION",
+      "institution_name": "PRESBYTERIAN UNIVERSITY OF EAST AFRICA",
+      "programme_name": "BACHELOR OF ARTS IN MASS COMMUNICATION",
       "cutoff_2024": 22.449,
       "cutoff_2023": 22.916,
       "cutoff_2022": 26.0,
@@ -48556,10 +48445,8 @@
       "raw_requirement_text": "ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "41196242PRESBYTERIAN UNIVERSITY OF EAST AFRICABACHELOR OF ARTS IN MASS COMMUNICATION 25.08424.8226.80222.92622.91622.449-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -48902,8 +48789,8 @@
       "source_page": 19,
       "row_number": 8,
       "programme_code": "1066244",
-      "institution_name": "MANAGEMENT UNIVERSITY",
-      "programme_name": "OF AFRICABACHELOR OF BUSINESS INFORMATION TECHNOLOGY",
+      "institution_name": "MANAGEMENT UNIVERSITY OF AFRICA",
+      "programme_name": "BACHELOR OF BUSINESS INFORMATION TECHNOLOGY",
       "cutoff_2024": null,
       "cutoff_2023": null,
       "cutoff_2022": null,
@@ -48936,18 +48823,16 @@
       "raw_requirement_text": "MAT A(121)/MAT B(122):C",
       "requirement_confidence": "high",
       "raw_text": "81066244MANAGEMENT UNIVERSITY OF AFRICABACHELOR OF BUSINESS INFORMATION TECHNOLOGY- - - - - - -",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
       "source_page": 19,
       "row_number": 9,
       "programme_code": "1063244",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF BUSINESS INFORMATION TECHNOLOGY",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF BUSINESS INFORMATION TECHNOLOGY",
       "cutoff_2024": 21.375,
       "cutoff_2023": 21.444,
       "cutoff_2022": 22.544,
@@ -48980,10 +48865,8 @@
       "raw_requirement_text": "MAT A(121)/MAT B(122):C",
       "requirement_confidence": "high",
       "raw_text": "91063244TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF BUSINESS INFORMATION TECHNOLOGY29.18626.34827.23522.54421.44421.375-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -49326,8 +49209,8 @@
       "source_page": 20,
       "row_number": 118,
       "programme_code": "1181244",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF BUSINESS INFORMATION TECHNOLOGY",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF BUSINESS INFORMATION TECHNOLOGY",
       "cutoff_2024": 21.375,
       "cutoff_2023": 21.444,
       "cutoff_2022": 44.0,
@@ -49360,10 +49243,8 @@
       "raw_requirement_text": "MAT A(121)/MAT B(122):C",
       "requirement_confidence": "high",
       "raw_text": "1181181244UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF BUSINESS INFORMATION TECHNOLOGY26.26424.20822.36122.54421.44421.375-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -49850,8 +49731,8 @@
       "source_page": 20,
       "row_number": 6,
       "programme_code": "1063247",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN SUPPLY CHAIN MANAGEMENT",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN SUPPLY CHAIN MANAGEMENT",
       "cutoff_2024": 21.375,
       "cutoff_2023": 21.444,
       "cutoff_2022": 44.0,
@@ -49884,10 +49765,8 @@
       "raw_requirement_text": "MAT A(121)/MAT B(122):C",
       "requirement_confidence": "high",
       "raw_text": "61063247TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN SUPPLY CHAIN MANAGEMENT- - - 22.54421.44421.375-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -51217,8 +51096,8 @@
       "source_page": 21,
       "row_number": 1,
       "programme_code": "1063280",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF TECHNOLOGY IN INDUSTRIAL MICROBIOLOGY & BIOTECHNOLOGY",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF TECHNOLOGY IN INDUSTRIAL MICROBIOLOGY & BIOTECHNOLOGY",
       "cutoff_2024": 15.683,
       "cutoff_2023": 16.974,
       "cutoff_2022": 17.459,
@@ -51266,10 +51145,8 @@
       "raw_requirement_text": "MAT A(121):C BIO(231):C+ CHE(233):C BACHELOR OF SCIENCE IN AGRIBUSINESS MANAGEMENT AND MARKETING BACHELOR OF SCIENCE (MICROBIOLOGY AND BIOTECHNOLOGY) BACHELOR OF SCIENCE (FOOD SCIENCE AND NUTRITION) BACHELOR OF SCIENCE (PUBLIC MANAGEMENT AND DEVELOPMENT) BACHELOR OF SCIENCE IN AGRIBUSINESS MANAGEMENT AND TRADE BACHELOR OF PURCHASING AND SUPPLY CHAIN MANAGEMENT BACHELOR OF PROCUREMENT AND LOGISTICS MANAGEMENT BACHELOR OF SCIENCE IN MICROBIOLOGY BACHELOR OF SCIENCE (MEDICAL MICROBIOLOGY) BACHELOR OF TECHNOLOGY IN INDUSTRIAL MICROBIOLOGY & BIOTECHNOLOGY BACHELOR OF AGRIBUSINESS MANAGEMENT BACHELOR OF SCIENCE (MECHANICAL AND INDUSTRIAL ENGINEERING) © Copyright 2025 Kenya Universities and Colleges Central Placement Service. - All Rights Reserved 42 of 78",
       "requirement_confidence": "high",
       "raw_text": "11063280TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF TECHNOLOGY IN INDUSTRIAL MICROBIOLOGY & BIOTECHNOLOGY25.72729.14516.79117.45916.97415.683-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -51845,8 +51722,8 @@
       "source_page": 21,
       "row_number": 887,
       "programme_code": "1480292",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF ARTS IN GEOGRAPHY",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF ARTS IN GEOGRAPHY",
       "cutoff_2024": 18.144,
       "cutoff_2023": 18.555,
       "cutoff_2022": 19.921,
@@ -51874,10 +51751,8 @@
       "raw_requirement_text": "GEO(312):C+",
       "requirement_confidence": "high",
       "raw_text": "8871480292CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF ARTS IN GEOGRAPHY 29.64322.58323.38119.92118.55518.144-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -52642,8 +52517,8 @@
       "source_page": 21,
       "row_number": 453,
       "programme_code": "1480296",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF ARTS IN INTERNATIONAL RELATIONS",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF ARTS IN INTERNATIONAL RELATIONS",
       "cutoff_2024": 23.1,
       "cutoff_2023": 22.449,
       "cutoff_2022": 22.916,
@@ -52676,10 +52551,8 @@
       "raw_requirement_text": "ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "4531480296CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF ARTS IN INTERNATIONAL RELATIONS 24.75631.04329.88929.52122.91622.44923.1",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -53724,8 +53597,8 @@
       "source_page": 22,
       "row_number": 2,
       "programme_code": "1066303",
-      "institution_name": "MANAGEMENT UNIVERSITY",
-      "programme_name": "OF AFRICABACHELOR OF ARTS IN DEVELOPMENT STUDIES",
+      "institution_name": "MANAGEMENT UNIVERSITY OF AFRICA",
+      "programme_name": "BACHELOR OF ARTS IN DEVELOPMENT STUDIES",
       "cutoff_2024": 22.449,
       "cutoff_2023": 22.916,
       "cutoff_2022": 22.926,
@@ -53742,10 +53615,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "21066303MANAGEMENT UNIVERSITY OF AFRICABACHELOR OF ARTS IN DEVELOPMENT STUDIES 24.14924.44422.2122.92622.91622.449-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -53778,8 +53649,8 @@
       "source_page": 22,
       "row_number": 474,
       "programme_code": "1063303",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF ARTS IN DEVELOPMENT STUDIES",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF ARTS IN DEVELOPMENT STUDIES",
       "cutoff_2024": 22.449,
       "cutoff_2023": 22.916,
       "cutoff_2022": 22.926,
@@ -53796,10 +53667,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "4741063303TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF ARTS IN DEVELOPMENT STUDIES 24.63324.12424.90222.92622.91622.449-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -53936,8 +53805,8 @@
       "source_page": 22,
       "row_number": 610,
       "programme_code": "1480303",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF ARTS IN DEVELOPMENT STUDIES",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF ARTS IN DEVELOPMENT STUDIES",
       "cutoff_2024": 22.449,
       "cutoff_2023": 22.916,
       "cutoff_2022": 22.926,
@@ -53954,18 +53823,16 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "6101480303CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF ARTS IN DEVELOPMENT STUDIES 25.14625.1325.26422.92622.91622.449-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
       "source_page": 22,
       "row_number": 11,
       "programme_code": "1181303",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF ARTS IN DEVELOPMENT STUDIES",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF ARTS IN DEVELOPMENT STUDIES",
       "cutoff_2024": 22.449,
       "cutoff_2023": 22.916,
       "cutoff_2022": 26.0,
@@ -53982,10 +53849,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "111181303UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF ARTS IN DEVELOPMENT STUDIES 25.37125.05325.70122.92622.91622.449-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -54194,8 +54059,8 @@
       "source_page": 22,
       "row_number": 3,
       "programme_code": "1063309",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN MATHEMATICS & COMPUTER SCIENCE",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN MATHEMATICS & COMPUTER SCIENCE",
       "cutoff_2024": 18.814,
       "cutoff_2023": 18.638,
       "cutoff_2022": 27.989,
@@ -54248,10 +54113,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "31063309TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN MATHEMATICS & COMPUTER SCIENCE32.1733.14630.68827.98918.63818.814-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -55786,8 +55649,8 @@
       "source_page": 23,
       "row_number": 6,
       "programme_code": "1063337",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF ARTS IN COUNSELLING PSYCHOLOGY",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF ARTS IN COUNSELLING PSYCHOLOGY",
       "cutoff_2024": 23.0,
       "cutoff_2023": 22.449,
       "cutoff_2022": 26.516,
@@ -55804,10 +55667,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "61063337TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF ARTS IN COUNSELLING PSYCHOLOGY - - - 22.92626.51622.44923.",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -55970,8 +55831,8 @@
       "source_page": 23,
       "row_number": 813,
       "programme_code": "1480337",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF ARTS IN COUNSELING PSYCHOLOGY",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF ARTS IN COUNSELING PSYCHOLOGY",
       "cutoff_2024": 22.449,
       "cutoff_2023": 22.916,
       "cutoff_2022": 22.926,
@@ -55988,10 +55849,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "8131480337CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF ARTS IN COUNSELING PSYCHOLOGY 24.73224.05324.59122.92622.91622.449-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -56024,8 +55883,8 @@
       "source_page": 23,
       "row_number": 15,
       "programme_code": "1181337",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF ARTS IN COUNSELING PSYCHOLOGY",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF ARTS IN COUNSELING PSYCHOLOGY",
       "cutoff_2024": null,
       "cutoff_2023": null,
       "cutoff_2022": null,
@@ -56042,10 +55901,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "151181337UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF ARTS IN COUNSELING PSYCHOLOGY - - - - - - -",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -57732,8 +57589,8 @@
       "source_page": 24,
       "row_number": 7,
       "programme_code": "1480366",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF SCIENCE (PHYSICS)",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF SCIENCE (PHYSICS)",
       "cutoff_2024": 15.683,
       "cutoff_2023": 16.974,
       "cutoff_2022": 17.459,
@@ -57771,10 +57628,8 @@
       "raw_requirement_text": "MAT A(121):C PHY(232):C+",
       "requirement_confidence": "high",
       "raw_text": "71480366CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF SCIENCE (PHYSICS) 25.28323.83916.79117.45916.97415.683-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -58618,8 +58473,8 @@
       "source_page": 24,
       "row_number": 2,
       "programme_code": "1480392",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF ARTS IN PHILOSOPHY",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF ARTS IN PHILOSOPHY",
       "cutoff_2024": 22.449,
       "cutoff_2023": 22.916,
       "cutoff_2022": 22.926,
@@ -58636,10 +58491,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "21480392CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF ARTS IN PHILOSOPHY 26.621- 25.73722.92622.91622.449-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -61372,8 +61225,8 @@
       "source_page": 25,
       "row_number": 5,
       "programme_code": "1063423",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN COMMUNITY HEALTH",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN COMMUNITY HEALTH",
       "cutoff_2024": 24.706,
       "cutoff_2023": 17.043,
       "cutoff_2022": 17.459,
@@ -61441,10 +61294,8 @@
       "raw_requirement_text": "BIO(231):C CHE(233):C MAT A(121)/PHY(232):C ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "51063423TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN COMMUNITY HEALTH 27.02932.12832.0117.45917.04324.706-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -61759,8 +61610,8 @@
       "source_page": 25,
       "row_number": 10,
       "programme_code": "1192423",
-      "institution_name": "GREAT",
-      "programme_name": "LAKES UNIVERSITY OF KISUMUBACHELOR OF SCIENCE IN COMMUNITY HEALTH",
+      "institution_name": "GREAT LAKES UNIVERSITY OF KISUMU",
+      "programme_name": "BACHELOR OF SCIENCE IN COMMUNITY HEALTH",
       "cutoff_2024": 15.864,
       "cutoff_2023": 43.0,
       "cutoff_2022": 17.0,
@@ -61828,10 +61679,8 @@
       "raw_requirement_text": "BIO(231):C CHE(233):C MAT A(121)/PHY(232):C ENG(101)/KIS(102):C BACHELOR OF SCIENCE (INTEGRATED FOREST RESOURCES MANAGEMENT) BACHELOR OF SCIENCE (CROP PROTECTION) BACHELOR OF SCIENCE WITH EDUCATION BACHELOR OF SCIENCE (CROP IMPROVEMENT & PROTECTION) BACHELOR OF SCIENCE (COMMUNITY HEALTH & DEVELOPMENT) © Copyright 2025 Kenya Universities and Colleges Central Placement Service. - All Rights Reserved 54 of 78",
       "requirement_confidence": "high",
       "raw_text": "101192423GREAT LAKES UNIVERSITY OF KISUMUBACHELOR OF SCIENCE IN COMMUNITY HEALTH 26.985- 28.3117.45917.04315.864-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -61992,8 +61841,8 @@
       "source_page": 25,
       "row_number": 13,
       "programme_code": "1480423",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF SCIENCE IN COMMUNITY HEALTH AND DEVELOPMENT",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF SCIENCE IN COMMUNITY HEALTH AND DEVELOPMENT",
       "cutoff_2024": 43.0,
       "cutoff_2023": 17.0,
       "cutoff_2022": 17.459,
@@ -62061,10 +61910,8 @@
       "raw_requirement_text": "BIO(231):C CHE(233):C MAT A(121)/PHY(232):C ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "131480423CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF SCIENCE IN COMMUNITY HEALTH AND DEVELOPMENT30.70530.24316.79117.45917.043- -",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -62550,8 +62397,8 @@
       "source_page": 26,
       "row_number": 1,
       "programme_code": "1063439",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN MOLECULAR BIOLOGY AND FORENSIC TECHNOLOGY",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN MOLECULAR BIOLOGY AND FORENSIC TECHNOLOGY",
       "cutoff_2024": null,
       "cutoff_2023": null,
       "cutoff_2022": null,
@@ -62599,10 +62446,8 @@
       "raw_requirement_text": "MAT A(121):C BIO(231):C+ CHE(233):C",
       "requirement_confidence": "high",
       "raw_text": "11063439TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN MOLECULAR BIOLOGY AND FORENSIC TECHNOLOGY28.17328.35216.79117.459- - -",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -62835,8 +62680,8 @@
       "source_page": 26,
       "row_number": 3,
       "programme_code": "1480445",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF ARTS (RELIGIOUS STUDIES)",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF ARTS (RELIGIOUS STUDIES)",
       "cutoff_2024": 20.93,
       "cutoff_2023": 19.67,
       "cutoff_2022": 19.956,
@@ -62869,10 +62714,8 @@
       "raw_requirement_text": "CRE(313)/IRE(314)/HRE(31 5):C+ ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "31480445CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF ARTS (RELIGIOUS STUDIES) 26.01424.47124.10519.95619.6720.93-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -63047,8 +62890,8 @@
       "source_page": 26,
       "row_number": 4,
       "programme_code": "1181446",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF ARTS IN THEOLOGY",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF ARTS IN THEOLOGY",
       "cutoff_2024": null,
       "cutoff_2023": 20.93,
       "cutoff_2022": 19.67,
@@ -63081,10 +62924,8 @@
       "raw_requirement_text": "CRE(313)/IRE(314)/HRE(31 5):C+ ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "41181446UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF ARTS IN THEOLOGY 26.1326.17925.5819.95619.6720.93-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -63175,8 +63016,8 @@
       "source_page": 26,
       "row_number": 7,
       "programme_code": "1196446",
-      "institution_name": "PRESBYTERIAN UNIVERSITY",
-      "programme_name": "OF EAST AFRICABACHELOR OF THEOLOGY",
+      "institution_name": "PRESBYTERIAN UNIVERSITY OF EAST AFRICA",
+      "programme_name": "BACHELOR OF THEOLOGY",
       "cutoff_2024": null,
       "cutoff_2023": 20.93,
       "cutoff_2022": 19.67,
@@ -63209,10 +63050,8 @@
       "raw_requirement_text": "CRE(313)/IRE(314)/HRE(31 5):C+ ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "71196446PRESBYTERIAN UNIVERSITY OF EAST AFRICABACHELOR OF THEOLOGY - 26.88920.99119.95619.6720.93-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -63303,8 +63142,8 @@
       "source_page": 26,
       "row_number": 10,
       "programme_code": "1192446",
-      "institution_name": "GREAT",
-      "programme_name": "LAKES UNIVERSITY OF KISUMUBACHELOR OF ARTS IN PASTORAL THEOLOGY",
+      "institution_name": "GREAT LAKES UNIVERSITY OF KISUMU",
+      "programme_name": "BACHELOR OF ARTS IN PASTORAL THEOLOGY",
       "cutoff_2024": null,
       "cutoff_2023": 20.93,
       "cutoff_2022": 19.67,
@@ -63337,10 +63176,8 @@
       "raw_requirement_text": "CRE(313)/IRE(314)/HRE(31 5):C+ ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "101192446GREAT LAKES UNIVERSITY OF KISUMUBACHELOR OF ARTS IN PASTORAL THEOLOGY - - 25.19819.95619.6720.93-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -63457,8 +63294,8 @@
       "source_page": 26,
       "row_number": 2,
       "programme_code": "1066448",
-      "institution_name": "MANAGEMENT UNIVERSITY",
-      "programme_name": "OF AFRICABACHELOR OF MANAGEMENT AND LEADERSHIP",
+      "institution_name": "MANAGEMENT UNIVERSITY OF AFRICA",
+      "programme_name": "BACHELOR OF MANAGEMENT AND LEADERSHIP",
       "cutoff_2024": 22.449,
       "cutoff_2023": 22.916,
       "cutoff_2022": 26.0,
@@ -63475,10 +63312,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "21066448MANAGEMENT UNIVERSITY OF AFRICABACHELOR OF MANAGEMENT AND LEADERSHIP 24.67524.25722.2122.92622.91622.449-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -64672,8 +64507,8 @@
       "source_page": 27,
       "row_number": 224,
       "programme_code": "1192465",
-      "institution_name": "GREAT",
-      "programme_name": "LAKES UNIVERSITY OF KISUMUBACHELOR OF SCIENCE (PHYSIOTHERAPY)",
+      "institution_name": "GREAT LAKES UNIVERSITY OF KISUMU",
+      "programme_name": "BACHELOR OF SCIENCE (PHYSIOTHERAPY)",
       "cutoff_2024": null,
       "cutoff_2023": 15.864,
       "cutoff_2022": null,
@@ -64741,10 +64576,8 @@
       "raw_requirement_text": "BIO(231):C+ CHE(233):C+ MAT A(121)/PHY(232):C+ ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "2241192465GREAT LAKES UNIVERSITY OF KISUMUBACHELOR OF SCIENCE (PHYSIOTHERAPY) 27.985- 35.887- - 15.864-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -66198,8 +66031,8 @@
       "source_page": 27,
       "row_number": 4,
       "programme_code": "1181513",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN CHEMISTRY",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF SCIENCE IN CHEMISTRY",
       "cutoff_2024": 15.683,
       "cutoff_2023": 16.974,
       "cutoff_2022": 17.459,
@@ -66237,10 +66070,8 @@
       "raw_requirement_text": "MAT A(121):C CHE(233):C+",
       "requirement_confidence": "high",
       "raw_text": "41181513UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN CHEMISTRY 25.62723.08816.79117.45916.97415.683-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -66388,8 +66219,8 @@
       "source_page": 27,
       "row_number": 8,
       "programme_code": "1480513",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF SCIENCE (CHEMISTRY)",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF SCIENCE (CHEMISTRY)",
       "cutoff_2024": 15.683,
       "cutoff_2023": 16.974,
       "cutoff_2022": 17.459,
@@ -66427,10 +66258,8 @@
       "raw_requirement_text": "MAT A(121):C CHE(233):C+",
       "requirement_confidence": "high",
       "raw_text": "81480513CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF SCIENCE (CHEMISTRY) 24.84323.37816.79117.45916.97415.683-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -67197,8 +67026,8 @@
       "source_page": 28,
       "row_number": 432,
       "programme_code": "1480522",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF ARTS IN HISTORY",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF ARTS IN HISTORY",
       "cutoff_2024": 21.123,
       "cutoff_2023": 21.604,
       "cutoff_2022": 27.0,
@@ -67226,10 +67055,8 @@
       "raw_requirement_text": "HAG(311):C+",
       "requirement_confidence": "high",
       "raw_text": "4321480522CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF ARTS IN HISTORY 24.65724.77325.90622.62721.60421.123-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -67535,8 +67362,8 @@
       "source_page": 28,
       "row_number": 1,
       "programme_code": "1063527",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF TECHNOLOGY IN ELECTRICAL AND ELECTRONIC ENGINEERING",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF TECHNOLOGY IN ELECTRICAL AND ELECTRONIC ENGINEERING",
       "cutoff_2024": 26.515,
       "cutoff_2023": 24.916,
       "cutoff_2022": 27.187,
@@ -67584,10 +67411,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ CHE(233):C+",
       "requirement_confidence": "high",
       "raw_text": "11063527TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF TECHNOLOGY IN ELECTRICAL AND ELECTRONIC ENGINEERING34.63334.98834.92727.18724.91626.515-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -67765,8 +67590,8 @@
       "source_page": 28,
       "row_number": 1,
       "programme_code": "1063530",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN ENVIRONMENTAL HEALTH SCIENCES (PUBLIC HEALTH)",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN ENVIRONMENTAL HEALTH SCIENCES (PUBLIC HEALTH)",
       "cutoff_2024": 15.864,
       "cutoff_2023": 17.043,
       "cutoff_2022": 17.459,
@@ -67834,18 +67659,16 @@
       "raw_requirement_text": "BIO(231):C+ CHE(233):C+ MAT A(121)/PHY(232):C+ ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "11063530TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN ENVIRONMENTAL HEALTH SCIENCES (PUBLIC HEALTH)29.11529.68428.73117.45917.04315.864-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
       "source_page": 28,
       "row_number": 1,
       "programme_code": "1063531",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN FISHERIES AND OCEANOGGRAPHY",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN FISHERIES AND OCEANOGGRAPHY",
       "cutoff_2024": 15.864,
       "cutoff_2023": 43.0,
       "cutoff_2022": 17.0,
@@ -67883,18 +67706,16 @@
       "raw_requirement_text": "BIO(231):C CHE(233):C",
       "requirement_confidence": "high",
       "raw_text": "11063531TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN FISHERIES AND OCEANOGGRAPHY37.66730.36916.79117.45917.04315.864-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
       "source_page": 28,
       "row_number": 1,
       "programme_code": "1063532",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF TECHNOLOGY (CIVIL ENGINEERING TECHNOLOGY)",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF TECHNOLOGY (CIVIL ENGINEERING TECHNOLOGY)",
       "cutoff_2024": 26.3,
       "cutoff_2023": 26.269,
       "cutoff_2022": 28.553,
@@ -67942,10 +67763,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ CHE(233):C+",
       "requirement_confidence": "high",
       "raw_text": "11063532TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF TECHNOLOGY (CIVIL ENGINEERING TECHNOLOGY)31.76134.35634.59629.99928.55326.26926.3",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -68123,8 +67942,8 @@
       "source_page": 28,
       "row_number": 2,
       "programme_code": "1063534",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF TECHNOLOGY IN MEDICAL ENGINEERING",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF TECHNOLOGY IN MEDICAL ENGINEERING",
       "cutoff_2024": 34.178,
       "cutoff_2023": 33.935,
       "cutoff_2022": 32.982,
@@ -68172,18 +67991,16 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ CHE(233):C+",
       "requirement_confidence": "high",
       "raw_text": "21063534TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF TECHNOLOGY IN MEDICAL ENGINEERING34.4735.96436.13232.98233.93534.178-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
       "source_page": 28,
       "row_number": 1,
       "programme_code": "1063535",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF TECHNOLOGY (MECHANICAL ENGINEERING TECHNOLOGY)",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF TECHNOLOGY (MECHANICAL ENGINEERING TECHNOLOGY)",
       "cutoff_2024": 27.768,
       "cutoff_2023": 27.452,
       "cutoff_2022": 26.589,
@@ -68231,10 +68048,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ CHE(233):C+",
       "requirement_confidence": "high",
       "raw_text": "11063535TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF TECHNOLOGY (MECHANICAL ENGINEERING TECHNOLOGY)33.15434.16433.94126.58927.45227.768-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -68469,8 +68284,8 @@
       "source_page": 28,
       "row_number": 1,
       "programme_code": "1063537",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF TECHNOLOGY IN MARINE ENGINEERING",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF TECHNOLOGY IN MARINE ENGINEERING",
       "cutoff_2024": 32.449,
       "cutoff_2023": 33.022,
       "cutoff_2022": 34.214,
@@ -68518,10 +68333,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ CHE(233):C+",
       "requirement_confidence": "high",
       "raw_text": "11063537TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF TECHNOLOGY IN MARINE ENGINEERING35.90236.32935.3531.16834.21433.02232.449",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -68840,8 +68653,8 @@
       "source_page": 28,
       "row_number": 7,
       "programme_code": "1480540",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF ECONOMICS AND FINANCE",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF ECONOMICS AND FINANCE",
       "cutoff_2024": 18.831,
       "cutoff_2023": 14.0,
       "cutoff_2022": 19.9,
@@ -68884,10 +68697,8 @@
       "raw_requirement_text": "MAT A(121):C+ ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "71480540CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF ECONOMICS AND FINANCE - - - - 19.91418.831-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -69630,8 +69441,8 @@
       "source_page": 29,
       "row_number": 267,
       "programme_code": "1181542",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN SOFTWARE ENGINEERING",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF SCIENCE IN SOFTWARE ENGINEERING",
       "cutoff_2024": 25.573,
       "cutoff_2023": 18.638,
       "cutoff_2022": 33.595,
@@ -69684,10 +69495,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "2671181542UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN SOFTWARE ENGINEERING 33.05134.34133.30633.59518.63825.573-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -70235,8 +70044,8 @@
       "source_page": 29,
       "row_number": 1,
       "programme_code": "1063548",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN MARITIME MANAGEMENT (COMMERCIAL)",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN MARITIME MANAGEMENT (COMMERCIAL)",
       "cutoff_2024": 15.864,
       "cutoff_2023": 43.0,
       "cutoff_2022": 17.0,
@@ -70274,10 +70083,8 @@
       "raw_requirement_text": "BIO(231):C CHE(233):C",
       "requirement_confidence": "high",
       "raw_text": "11063548TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN MARITIME MANAGEMENT (COMMERCIAL)32.262- 16.79117.45917.04315.864-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -70640,8 +70447,8 @@
       "source_page": 29,
       "row_number": 659,
       "programme_code": "1480550",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF ARTS IN POLITICAL SCIENCE",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF ARTS IN POLITICAL SCIENCE",
       "cutoff_2024": 22.449,
       "cutoff_2023": 22.916,
       "cutoff_2022": 24.035,
@@ -70658,10 +70465,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "6591480550CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF ARTS IN POLITICAL SCIENCE 24.38424.94125.80824.03522.91622.449-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -71200,8 +71005,8 @@
       "source_page": 29,
       "row_number": 148,
       "programme_code": "1192560",
-      "institution_name": "GREAT",
-      "programme_name": "LAKES UNIVERSITY OF KISUMUBACHELOR OF SCIENCE CLINICAL MEDICINE AND COMMUNITY HEALTH",
+      "institution_name": "GREAT LAKES UNIVERSITY OF KISUMU",
+      "programme_name": "BACHELOR OF SCIENCE CLINICAL MEDICINE AND COMMUNITY HEALTH",
       "cutoff_2024": 34.6,
       "cutoff_2023": 34.408,
       "cutoff_2022": 29.194,
@@ -71269,10 +71074,8 @@
       "raw_requirement_text": "BIO(231):C+ CHE(233):C+ MAT A(121)/PHY(232):C+ ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "1481192560GREAT LAKES UNIVERSITY OF KISUMUBACHELOR OF SCIENCE CLINICAL MEDICINE AND COMMUNITY HEALTH31.342- 39.15937.16229.19434.40834.6",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -71741,8 +71544,8 @@
       "source_page": 30,
       "row_number": 1,
       "programme_code": "1063565",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN MARINE RESOURCE MANAGEMENT",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN MARINE RESOURCE MANAGEMENT",
       "cutoff_2024": 15.864,
       "cutoff_2023": 17.043,
       "cutoff_2022": 17.459,
@@ -71780,10 +71583,8 @@
       "raw_requirement_text": "BIO(231):C CHE(233):C",
       "requirement_confidence": "high",
       "raw_text": "11063565TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN MARINE RESOURCE MANAGEMENT28.43633.30916.79117.45917.04315.864-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -72159,8 +71960,8 @@
       "source_page": 30,
       "row_number": 1,
       "programme_code": "1063584",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN MATHEMATICS AND FINANCE",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN MATHEMATICS AND FINANCE",
       "cutoff_2024": 18.831,
       "cutoff_2023": 19.914,
       "cutoff_2022": 20.1,
@@ -72203,10 +72004,8 @@
       "raw_requirement_text": "MAT A(121):C+ ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "11063584TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN MATHEMATICS AND FINANCE27.70826.920.04820.119.91418.831-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -72287,8 +72086,8 @@
       "source_page": 30,
       "row_number": 3,
       "programme_code": "1181587",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE (AGRIBUSINESS)",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF SCIENCE (AGRIBUSINESS)",
       "cutoff_2024": 15.864,
       "cutoff_2023": 16.974,
       "cutoff_2022": 17.459,
@@ -72316,10 +72115,8 @@
       "raw_requirement_text": "MAT A(121):C BIO(231)/AGR(443)/BST(56 5):C+",
       "requirement_confidence": "high",
       "raw_text": "31181587UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE (AGRIBUSINESS) 30.64623.76716.79117.45916.97415.864-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -72363,8 +72160,8 @@
       "source_page": 30,
       "row_number": 5,
       "programme_code": "1192187",
-      "institution_name": "GREAT",
-      "programme_name": "LAKES UNIVERSITY OF KISUMUBACHELOR OF SCIENCE (AGRIBUSINESS MANAGEMENT)",
+      "institution_name": "GREAT LAKES UNIVERSITY OF KISUMU",
+      "programme_name": "BACHELOR OF SCIENCE (AGRIBUSINESS MANAGEMENT)",
       "cutoff_2024": 15.864,
       "cutoff_2023": 16.974,
       "cutoff_2022": 17.459,
@@ -72392,10 +72189,8 @@
       "raw_requirement_text": "MAT A(121):C BIO(231)/AGR(443)/BST(56 5):C+",
       "requirement_confidence": "high",
       "raw_text": "51192187GREAT LAKES UNIVERSITY OF KISUMUBACHELOR OF SCIENCE (AGRIBUSINESS MANAGEMENT)24.063- 23.14417.45916.97415.864-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -74967,8 +74762,8 @@
       "source_page": 31,
       "row_number": 12,
       "programme_code": "1480146",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF ARTS IN ECONOMICS",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF ARTS IN ECONOMICS",
       "cutoff_2024": 18.831,
       "cutoff_2023": 14.0,
       "cutoff_2022": 19.9,
@@ -75011,10 +74806,8 @@
       "raw_requirement_text": "MAT A(121):C+ ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "121480146CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF ARTS IN ECONOMICS - - - 20.119.91418.831-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -75251,8 +75044,8 @@
       "source_page": 31,
       "row_number": 862,
       "programme_code": "1181654",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF BUSINESS ADMINISTRATION IN ACCOUNTING",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF BUSINESS ADMINISTRATION IN ACCOUNTING",
       "cutoff_2024": 18.831,
       "cutoff_2023": 19.914,
       "cutoff_2022": 20.1,
@@ -75295,10 +75088,8 @@
       "raw_requirement_text": "MAT A(121):C+ ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "8621181654UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF BUSINESS ADMINISTRATION IN ACCOUNTING25.03623.54620.04820.119.91418.831-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -76690,8 +76481,8 @@
       "source_page": 32,
       "row_number": 1,
       "programme_code": "1063696",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE (MEDICAL ENGINEERING)",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE (MEDICAL ENGINEERING)",
       "cutoff_2024": 34.8,
       "cutoff_2023": 36.249,
       "cutoff_2022": 36.56,
@@ -76739,10 +76530,8 @@
       "raw_requirement_text": "MAT A(121):C PHY(232):C CHE(233):C",
       "requirement_confidence": "high",
       "raw_text": "11063696TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE (MEDICAL ENGINEERING) 36.25837.64837.94935.92936.5636.24934.8",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -77450,8 +77239,8 @@
       "source_page": 32,
       "row_number": 43,
       "programme_code": "1063732",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN PUBLIC HEALTH",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN PUBLIC HEALTH",
       "cutoff_2024": 25.5,
       "cutoff_2023": null,
       "cutoff_2022": null,
@@ -77519,10 +77308,8 @@
       "raw_requirement_text": "BIO(231):C+ CHE(233):C+ MAT A(121)/PHY(232):C+ ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "0431063732TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN PUBLIC HEALTH - - - - - - 25.5",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -78222,8 +78009,8 @@
       "source_page": 32,
       "row_number": 413,
       "programme_code": "1181732",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN PUBLIC HEALTH",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF SCIENCE IN PUBLIC HEALTH",
       "cutoff_2024": 15.864,
       "cutoff_2023": 17.043,
       "cutoff_2022": 29.365,
@@ -78291,10 +78078,8 @@
       "raw_requirement_text": "BIO(231):C+ CHE(233):C+ MAT A(121)/PHY(232):C+ ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "4131181732UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN PUBLIC HEALTH 27.83128.23728.71629.36517.04315.864-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -78704,8 +78489,8 @@
       "source_page": 32,
       "row_number": 3,
       "programme_code": "1063806",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF ARTS IN SOCIOLOGY",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF ARTS IN SOCIOLOGY",
       "cutoff_2024": 22.449,
       "cutoff_2023": 22.916,
       "cutoff_2022": 22.926,
@@ -78722,10 +78507,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "31063806TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF ARTS IN SOCIOLOGY 25.06725.14724.97722.92622.91622.449-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -78919,8 +78702,8 @@
       "source_page": 33,
       "row_number": 1,
       "programme_code": "1063856",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN STATISTICS & COMPUTER SCIENCE",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN STATISTICS & COMPUTER SCIENCE",
       "cutoff_2024": 18.814,
       "cutoff_2023": 18.638,
       "cutoff_2022": 19.223,
@@ -78973,10 +78756,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "11063856TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN STATISTICS & COMPUTER SCIENCE29.04531.22429.3319.22318.63818.814-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -79035,8 +78816,8 @@
       "source_page": 33,
       "row_number": 1,
       "programme_code": "1063672",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF ARTS IN CONFLICTS AND SECURITY STUDIES",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF ARTS IN CONFLICTS AND SECURITY STUDIES",
       "cutoff_2024": 23.5,
       "cutoff_2023": 22.449,
       "cutoff_2022": 27.973,
@@ -79053,10 +78834,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "11063672TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF ARTS IN CONFLICTS AND SECURITY STUDIES25.3826.9928.40528.5727.97322.44923.5",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -83655,8 +83434,8 @@
       "source_page": 35,
       "row_number": 7,
       "programme_code": "1480312",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF ARTS IN ENVIRONMENTAL PLANNING AND MANAGEMENT",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF ARTS IN ENVIRONMENTAL PLANNING AND MANAGEMENT",
       "cutoff_2024": 15.864,
       "cutoff_2023": 43.0,
       "cutoff_2022": 17.0,
@@ -83704,10 +83483,8 @@
       "raw_requirement_text": "BIO(231)/AGR(443):C+ CHE(233)/GEO(312):C+",
       "requirement_confidence": "high",
       "raw_text": "71480312CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF ARTS IN ENVIRONMENTAL PLANNING AND MANAGEMENT- 25.95816.79117.45917.04315.864-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -84305,8 +84082,8 @@
       "source_page": 35,
       "row_number": 1,
       "programme_code": "1063B76",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF TECHNOLOGY IN APPLIED PHYSICS (ELECTRONICS & INSTRUMENTATION)",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF TECHNOLOGY IN APPLIED PHYSICS (ELECTRONICS & INSTRUMENTATION)",
       "cutoff_2024": 15.683,
       "cutoff_2023": 15.982,
       "cutoff_2022": 16.787,
@@ -84354,10 +84131,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ CHE(233):C+",
       "requirement_confidence": "high",
       "raw_text": "11063B76TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF TECHNOLOGY IN APPLIED PHYSICS (ELECTRONICS & INSTRUMENTATION)26.3927.83727.93616.78715.98215.683-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -84421,8 +84196,8 @@
       "source_page": 35,
       "row_number": 1,
       "programme_code": "1063B80",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF TECHNOLOGY IN RENEWABLE ENERGY & ENVIRONMENTAL PHYSICS",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF TECHNOLOGY IN RENEWABLE ENERGY & ENVIRONMENTAL PHYSICS",
       "cutoff_2024": 15.683,
       "cutoff_2023": 15.982,
       "cutoff_2022": 16.787,
@@ -84470,10 +84245,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ CHE(233):C+",
       "requirement_confidence": "high",
       "raw_text": "11063B80TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF TECHNOLOGY IN RENEWABLE ENERGY & ENVIRONMENTAL PHYSICS25.5726.12616.916.78715.98215.683-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -85275,8 +85048,8 @@
       "source_page": 36,
       "row_number": 1,
       "programme_code": "1063225",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF TECHNOLOGY IN HOSPITALITY MANAGEMENT",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF TECHNOLOGY IN HOSPITALITY MANAGEMENT",
       "cutoff_2024": 22.771,
       "cutoff_2023": 21.375,
       "cutoff_2022": 23.636,
@@ -85293,10 +85066,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "11063225TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF TECHNOLOGY IN HOSPITALITY MANAGEMENT24.62924.68822.36124.41723.63621.37522.771",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -86114,8 +85885,8 @@
       "source_page": 36,
       "row_number": 2,
       "programme_code": "1181471",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN NETWORKS AND COMMUNICATION SYSTEMS",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF SCIENCE IN NETWORKS AND COMMUNICATION SYSTEMS",
       "cutoff_2024": 18.814,
       "cutoff_2023": 18.638,
       "cutoff_2022": 19.223,
@@ -86168,10 +85939,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ ENG(101)/KIS(102):C BACHELOR OF TECHNOLOGY (ENVIRONMENTAL RESOURCE MANAGEMENT) BACHELOR OF SCIENCE (ZOOLOGY) BACHELOR OF SCIENCE IN LEATHER TECHNOLOGY BACHELOR OF SCIENCE (PHYSIOTHERAPY) BACHELOR OF SCIENCE (PARAMEDIC SCIENCE) BACHELOR OF ACCOUNTANCY AND FINANCIAL MANAGEMENT BACHELOR OF SCIENCE IN NETWORKS AND COMMUNICATION SYSTEMS BACHELOR OF THE BUILT ENVIRONMENT (URBAN AND REGIONAL PLANNING) BACHELOR OF SCIENCE IN DENTAL TECHNOLOGY BACHELOR OF SCIENCE (CORPORATE COMMUNICATION AND MANAGEMENT) BACHELOR OF SCIENCE (ACCOUNTANCY) BACHELOR OF TECHNOLOGY (OFFICE ADMINISTRATION AND TECHNOLOGY) BACHELOR OF TECHNOLOGY (INSTITUTIONAL MANAGEMENT) BACHELOR OF COMMUNICATION & PUBLIC RELATIONS BACHELOR OF SCIENCE (BOTANY) © Copyright 2025 Kenya Universities and Colleges Central Placement Service. - All Rights Reserved 57 of 78",
       "requirement_confidence": "high",
       "raw_text": "21181471UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN NETWORKS AND COMMUNICATION SYSTEMS 25.35425.44719.48119.22318.63818.814-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -86315,8 +86084,8 @@
       "source_page": 36,
       "row_number": 1,
       "programme_code": "1063426",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF TECHNOLOGY IN APPLIED CHEMISTRY (ANALYTICAL AND INDUSTRIAL OPTIONS)",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF TECHNOLOGY IN APPLIED CHEMISTRY (ANALYTICAL AND INDUSTRIAL OPTIONS)",
       "cutoff_2024": 15.683,
       "cutoff_2023": 15.982,
       "cutoff_2022": 16.787,
@@ -86364,18 +86133,16 @@
       "raw_requirement_text": "MAT A(121):C PHY(232):C CHE(233):C+",
       "requirement_confidence": "high",
       "raw_text": "11063426TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF TECHNOLOGY IN APPLIED CHEMISTRY (ANALYTICAL AND INDUSTRIAL OPTIONS) 25.34325.74916.916.78715.98215.683-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
       "source_page": 36,
       "row_number": 1,
       "programme_code": "1063194",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF MEDICAL LABORATORY SCIENCES",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF MEDICAL LABORATORY SCIENCES",
       "cutoff_2024": 33.1,
       "cutoff_2023": 35.897,
       "cutoff_2022": 35.103,
@@ -86443,10 +86210,8 @@
       "raw_requirement_text": "BIO(231):C+ CHE(233):C+ MAT A(121)/PHY(232):C+ ENG(101)/KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "11063194TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF MEDICAL LABORATORY SCIENCES 32.90933.81635.22833.58935.10335.89733.1",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -86855,8 +86620,8 @@
       "source_page": 37,
       "row_number": 1,
       "programme_code": "1063P99",
-      "institution_name": "TECHNICAL UNIVERSITY",
-      "programme_name": "OF MOMBASABACHELOR OF SCIENCE IN NAUTICAL SCIENCE",
+      "institution_name": "TECHNICAL UNIVERSITY OF MOMBASA",
+      "programme_name": "BACHELOR OF SCIENCE IN NAUTICAL SCIENCE",
       "cutoff_2024": null,
       "cutoff_2023": null,
       "cutoff_2022": null,
@@ -86875,7 +86640,6 @@
       "raw_text": "11063P99TECHNICAL UNIVERSITY OF MOMBASABACHELOR OF SCIENCE IN NAUTICAL SCIENCE - - - - - - -",
       "confidence": "medium",
       "warnings": [
-        "heuristic_institution_split",
         "requirements_not_found_in_old_pdf"
       ]
     },
@@ -87219,8 +86983,8 @@
       "source_page": 37,
       "row_number": 4,
       "programme_code": "1181202",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN FOODS, NUTRITION AND DIETETICS",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF SCIENCE IN FOODS, NUTRITION AND DIETETICS",
       "cutoff_2024": 15.864,
       "cutoff_2023": 17.043,
       "cutoff_2022": 17.459,
@@ -87298,18 +87062,16 @@
       "raw_requirement_text": "BIO(231):C CHE(233):C MAT A(121)/MAT B(122)/PHY(232)/GEO(312):C ENG(101)/KIS(102):C BACHELOR OF SCIENCE (ECONOMICS & STATISTICS) BACHELOR OF SCIENCE IN NUTRITION AND DIETETICS BACHELOR OF ARTS (WITH EDUCATION) © Copyright 2025 Kenya Universities and Colleges Central Placement Service. - All Rights Reserved 35 of 78",
       "requirement_confidence": "high",
       "raw_text": "41181202UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN FOODS, NUTRITION AND DIETETICS28.19225.73616.79117.45917.04315.864-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
       "source_page": 37,
       "row_number": 5,
       "programme_code": "1192202",
-      "institution_name": "GREAT",
-      "programme_name": "LAKES UNIVERSITY OF KISUMUBACHELOR OF SCIENCE IN COMMUNITY NUTRITION AND HEALTH DEVELOPMENT",
+      "institution_name": "GREAT LAKES UNIVERSITY OF KISUMU",
+      "programme_name": "BACHELOR OF SCIENCE IN COMMUNITY NUTRITION AND HEALTH DEVELOPMENT",
       "cutoff_2024": 15.864,
       "cutoff_2023": 43.0,
       "cutoff_2022": 17.0,
@@ -87387,10 +87149,8 @@
       "raw_requirement_text": "BIO(231):C CHE(233):C MAT A(121)/MAT B(122)/PHY(232)/GEO(312):C ENG(101)/KIS(102):C",
       "requirement_confidence": "high",
       "raw_text": "51192202GREAT LAKES UNIVERSITY OF KISUMUBACHELOR OF SCIENCE IN COMMUNITY NUTRITION AND HEALTH DEVELOPMENT27.899- 25.45917.45917.04315.864-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -87873,8 +87633,8 @@
       "source_page": 37,
       "row_number": 1,
       "programme_code": "1480106",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF ARTS IN ANTHROPOLOGY",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF ARTS IN ANTHROPOLOGY",
       "cutoff_2024": 22.449,
       "cutoff_2023": 22.916,
       "cutoff_2022": 22.926,
@@ -87891,10 +87651,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "11480106CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF ARTS IN ANTHROPOLOGY 27.75224.02124.79822.92622.91622.449-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -89468,8 +89226,8 @@
       "source_page": 38,
       "row_number": 1,
       "programme_code": "1181506",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN ELECTRONICS",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF SCIENCE IN ELECTRONICS",
       "cutoff_2024": 15.683,
       "cutoff_2023": 15.982,
       "cutoff_2022": 16.787,
@@ -89517,10 +89275,8 @@
       "raw_requirement_text": "MAT A(121):C PHY(232):C CHE(233):C",
       "requirement_confidence": "high",
       "raw_text": "11181506UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN ELECTRONICS 25.91924.16324.73416.78715.98215.683-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -90323,8 +90079,8 @@
       "source_page": 38,
       "row_number": 1,
       "programme_code": "1480652",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF JUSTICE AND PEACE",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF JUSTICE AND PEACE",
       "cutoff_2024": 22.449,
       "cutoff_2023": 22.916,
       "cutoff_2022": 26.0,
@@ -90341,10 +90097,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "11480652CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF JUSTICE AND PEACE 25.9824.35224.99922.92622.91622.449- BACHELOR OF SCIENCE IN ELECTRONICS BACHELOR OF LAND AND ESTATE MANAGEMENT BACHELOR OF CONSTRUCTION MANAGEMENT BACHELOR OF SCIENCE (MICROPROCESSOR TECHNOLOGY AND INSTRUMENTATION) BACHELOR OF EDUCATION (ARTS) FINE ART BACHELOR OF SPORTS SCIENCE & MANAGEMENT BACHELOR OF SCIENCE IN MEDICAL MICROBIOLOGY BACHELOR OF SCIENCE (STRATEGIC MANAGEMENT) BACHELOR OF SCIENCE (FOOD SCIENCE AND NUTRITION) BACHELOR OF SCIENCE IN DISASTER MANAGEMENT BACHELOR OF TECHNOLOGY (INDUSTRIAL AND APPLIED CHEMISTRY) BACHELOR OF SCIENCE (FINANCE) BACHELOR OF JUSTICE AND PEACE BACHELOR OF SCIENCE (TELECOMMUNICATION AND INFORMATION ENGINEERING) BACHELOR OF ARTS (ENGLISH & COMMUNICATION) BACHELOR OF ARTS IN DESIGN (INTERIOR DESIGN, WITH IT) BACHELOR OF ARTS (HUMAN RIGHTS) BACHELOR OF ARTS (URBAN AND REGIONAL PLANNING, WITH IT) BACHELOR OF SCIENCE IN AGRIBUSINESS ECONOMICS AND FOOD INDUSTRY MANAGEMENT BACHELOR OF SCIENCE (INDUSTRIAL MATHEMATICS) BACHELOR OF SCIENCE IN FINANCE AND STATISTICS BACHELOR OF TECHNOLOGY (PRINTING TECHNOLOGY) BACHELOR OF SCIENCE (GEOPHYSICS)",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -92692,8 +92446,8 @@
       "source_page": 40,
       "row_number": 1,
       "programme_code": "1181283",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN AUTOMOTIVE TECHNOLOGY",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF SCIENCE IN AUTOMOTIVE TECHNOLOGY",
       "cutoff_2024": 15.683,
       "cutoff_2023": 15.982,
       "cutoff_2022": 16.787,
@@ -92741,10 +92495,8 @@
       "raw_requirement_text": "MAT A(121):C+ PHY(232):C+ CHE(233):C+",
       "requirement_confidence": "high",
       "raw_text": "11181283UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN AUTOMOTIVE TECHNOLOGY25.34829.6425.83916.78715.98215.683-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -93008,8 +92760,8 @@
       "source_page": 40,
       "row_number": 1,
       "programme_code": "1181J25",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN AVIATION MANAGEMENT",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF SCIENCE IN AVIATION MANAGEMENT",
       "cutoff_2024": null,
       "cutoff_2023": null,
       "cutoff_2022": null,
@@ -93042,10 +92794,8 @@
       "raw_requirement_text": "MAT A(121)/MAT B(122):C",
       "requirement_confidence": "high",
       "raw_text": "11181J25UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN AVIATION MANAGEMENT- - - - - - -",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -93276,8 +93026,8 @@
       "source_page": 40,
       "row_number": 1,
       "programme_code": "1181J27",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF ARTS IN SOCIAL WORK",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF ARTS IN SOCIAL WORK",
       "cutoff_2024": null,
       "cutoff_2023": null,
       "cutoff_2022": null,
@@ -93294,10 +93044,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "11181J27UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF ARTS IN SOCIAL WORK - - - - - - -",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -93993,8 +93741,8 @@
       "source_page": 41,
       "row_number": 1,
       "programme_code": "1181B82",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF BUSINESS ADMINISTRATION IN FINANCE",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF BUSINESS ADMINISTRATION IN FINANCE",
       "cutoff_2024": 18.831,
       "cutoff_2023": null,
       "cutoff_2022": 20.1,
@@ -94022,10 +93770,8 @@
       "raw_requirement_text": "MAT A(121):C+",
       "requirement_confidence": "high",
       "raw_text": "11181B82UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF BUSINESS ADMINISTRATION IN FINANCE23.26823.39820.04820.1- 18.831-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -99429,8 +99175,8 @@
       "source_page": 44,
       "row_number": 1,
       "programme_code": "1181167",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF MUSIC IN MUSIC EDUCATION",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF MUSIC IN MUSIC EDUCATION",
       "cutoff_2024": null,
       "cutoff_2023": null,
       "cutoff_2022": null,
@@ -99468,10 +99214,8 @@
       "raw_requirement_text": "HAG(311)/GEO(312)/CRE(3 13)/IRE(314)/HRE(315)/SEE (316)/ENG(101)/KIS(102)/ MAT A(121)/MAT B(122)/HSC(441)/ARD(442) /CMP(451)/FRE(501)/GER( 502)/ARB(503)/KSL(504)/M UC(511)/ACC(561)/COM(5 62)/BST(565):C+ HAG(311)/GEO(312)/CRE(3 13)/IRE(314)/HRE(315)/SEE( 316)/ENG(101)/KIS(102)/M AT A(121)/MAT B(122)/HSC(441)/ARD(442) /CMP(451)/FRE(501)/GER(5 02)/ARB(503)/KSL(504)/MU C(511)/ACC(561)/COM(562 )/BST(565):C+",
       "requirement_confidence": "high",
       "raw_text": "11181167UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF MUSIC IN MUSIC EDUCATION - - - - - - -",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -100099,8 +99843,8 @@
       "source_page": 45,
       "row_number": 1,
       "programme_code": "1181J26",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN FASHION AND TEXTILE DESIGN",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF SCIENCE IN FASHION AND TEXTILE DESIGN",
       "cutoff_2024": null,
       "cutoff_2023": null,
       "cutoff_2022": null,
@@ -100128,10 +99872,8 @@
       "raw_requirement_text": "CHE(233):C",
       "requirement_confidence": "high",
       "raw_text": "11181J26UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN FASHION AND TEXTILE DESIGN- - - - - - -",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -100200,8 +99942,8 @@
       "source_page": 45,
       "row_number": 1,
       "programme_code": "1181172",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN BIOMEDICAL SCIENCE",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF SCIENCE IN BIOMEDICAL SCIENCE",
       "cutoff_2024": null,
       "cutoff_2023": null,
       "cutoff_2022": null,
@@ -100244,10 +99986,8 @@
       "raw_requirement_text": "BIO(231):C+ MAT A(121)/PHY(232):C+",
       "requirement_confidence": "high",
       "raw_text": "11181172UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN BIOMEDICAL SCIENCE - - - - - - -",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -100650,8 +100390,8 @@
       "source_page": 45,
       "row_number": 1,
       "programme_code": "1480325",
-      "institution_name": "CATHOLIC UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICABACHELOR OF ARTS ( KISWAHILI AND COMMUNICATION)",
+      "institution_name": "CATHOLIC UNIVERSITY OF EASTERN AFRICA",
+      "programme_name": "BACHELOR OF ARTS ( KISWAHILI AND COMMUNICATION)",
       "cutoff_2024": 22.449,
       "cutoff_2023": 22.916,
       "cutoff_2022": 22.926,
@@ -100679,10 +100419,8 @@
       "raw_requirement_text": "KIS(102):C+",
       "requirement_confidence": "high",
       "raw_text": "11480325CATHOLIC UNIVERSITY OF EASTERN AFRICABACHELOR OF ARTS ( KISWAHILI AND COMMUNICATION)25.14826.76727.99922.92622.91622.449-",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",
@@ -104278,8 +104016,8 @@
       "source_page": 47,
       "row_number": 1,
       "programme_code": "1181J28",
-      "institution_name": "UNIVERSITY",
-      "programme_name": "OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN HOTEL AND HOSPITALITY MANAGEMENT",
+      "institution_name": "UNIVERSITY OF EASTERN AFRICA, BARATON",
+      "programme_name": "BACHELOR OF SCIENCE IN HOTEL AND HOSPITALITY MANAGEMENT",
       "cutoff_2024": null,
       "cutoff_2023": null,
       "cutoff_2022": null,
@@ -104296,10 +104034,8 @@
       "raw_requirement_text": "",
       "requirement_confidence": "high",
       "raw_text": "11181J28UNIVERSITY OF EASTERN AFRICA, BARATONBACHELOR OF SCIENCE IN HOTEL AND HOSPITALITY MANAGEMENT- - - - - - -",
-      "confidence": "medium",
-      "warnings": [
-        "heuristic_institution_split"
-      ]
+      "confidence": "high",
+      "warnings": []
     },
     {
       "source": "DEGREE_CUTOFFS_14_07_2025.pdf",

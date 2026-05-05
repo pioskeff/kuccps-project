@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { ArrowRight, GraduationCap, RefreshCcw } from "lucide-react";
-import { getAcademicProfile, getDiplomaProgrammes, getEligibleProgrammes, getProgrammeDetail, getSubjects } from "./api/client";
+import { getAcademicProfile, getBasketRecommendation, getDiplomaProgrammes, getEligibleProgrammes, getProgrammeDetail, getSubjects } from "./api/client";
 import AcademicProfile from "./components/AcademicProfile.jsx";
+import BasketStrategy from "./components/BasketStrategy.jsx";
 import GradeGrid from "./components/GradeGrid.jsx";
 import ProgrammeExplorer from "./components/ProgrammeExplorer.jsx";
 
@@ -24,6 +25,10 @@ export default function App() {
   const [query, setQuery] = useState("");
   const [filters, setFilters] = useState({ status: "all", trend: "all", institution: "" });
   const [selectedProgramme, setSelectedProgramme] = useState(null);
+  const [basket, setBasket] = useState([]);
+  const [basketRecommendation, setBasketRecommendation] = useState(null);
+  const [basketLoading, setBasketLoading] = useState(false);
+  const [basketError, setBasketError] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
@@ -85,6 +90,42 @@ export default function App() {
     }
   }
 
+  function toggleBasket(programme) {
+    setBasket((current) => {
+      if (current.some((item) => item.programme_code === programme.programme_code)) {
+        return current.filter((item) => item.programme_code !== programme.programme_code);
+      }
+      return [...current, programme].slice(0, 8);
+    });
+    setBasketRecommendation(null);
+  }
+
+  function removeFromBasket(programmeCode) {
+    setBasket((current) => current.filter((item) => item.programme_code !== programmeCode));
+    setBasketRecommendation(null);
+  }
+
+  async function recommendBasket() {
+    if (basket.length === 0) {
+      setBasketError("Save at least one programme first.");
+      return;
+    }
+    setBasketLoading(true);
+    setBasketError("");
+    try {
+      setBasketRecommendation(
+        await getBasketRecommendation({
+          grades,
+          programmeCodes: basket.map((programme) => programme.programme_code),
+        }),
+      );
+    } catch (err) {
+      setBasketError(err.message);
+    } finally {
+      setBasketLoading(false);
+    }
+  }
+
   useEffect(() => {
     checkProgrammes();
     // Run the initial calculation once the subject catalog arrives.
@@ -127,6 +168,14 @@ export default function App() {
         </div>
         <div className="rightColumn">
           <AcademicProfile profile={profile} />
+          <BasketStrategy
+            basket={basket}
+            recommendation={basketRecommendation}
+            loading={basketLoading}
+            error={basketError}
+            onRecommend={recommendBasket}
+            onRemove={removeFromBasket}
+          />
           <ProgrammeExplorer
             query={query}
             onQueryChange={setQuery}
@@ -140,6 +189,8 @@ export default function App() {
             selectedProgramme={selectedProgramme}
             onSelectProgramme={selectProgramme}
             onCloseDetail={() => setSelectedProgramme(null)}
+            basketCodes={basket.map((programme) => programme.programme_code)}
+            onToggleBasket={toggleBasket}
           />
         </div>
       </div>
