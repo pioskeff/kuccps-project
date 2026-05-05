@@ -138,3 +138,38 @@ class AssessmentScoreResponse(BaseModel):
     structured_profile: dict[str, list[str]]
     career_matches: list[CareerMatchResponse]
     recommended_programmes: list[ProgrammeSummaryResponse]
+
+
+class GuidanceGenerateRequest(GradeInput):
+    assessment_answers: dict[str, str] = Field(default_factory=dict)
+    basket_programme_codes: list[str] = Field(default_factory=list, max_length=20)
+    mean_grade: str | None = None
+
+
+class GuidanceRecommendationResponse(BaseModel):
+    title: str
+    programme_code: str | None = None
+    institution_name: str | None = None
+    fit: str
+    risk: str
+    action: str
+
+
+class GuidanceCareerPathResponse(BaseModel):
+    title: str
+    why_it_fits: str
+    market_signal: str
+    related_programmes: list[str] = Field(default_factory=list)
+
+
+class GuidanceResponse(BaseModel):
+    provider: str
+    academic_profile: AcademicProfileResponse
+    career_profile: AssessmentScoreResponse
+    basket_strategy: BasketRecommendationResponse | None = None
+    summary: str
+    top_recommendations: list[GuidanceRecommendationResponse]
+    career_paths: list[GuidanceCareerPathResponse]
+    basket_advice: list[str]
+    warnings: list[str] = Field(default_factory=list)
+    next_steps: list[str]

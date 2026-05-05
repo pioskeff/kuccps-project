@@ -72,6 +72,17 @@ export function getBasketRecommendation({ grades, programmeCodes }) {
   });
 }
 
+export function generateGuidance({ grades, assessmentAnswers, basketProgrammeCodes }) {
+  return request("/api/guidance/generate", {
+    method: "POST",
+    body: JSON.stringify({
+      grades,
+      assessment_answers: assessmentAnswers,
+      basket_programme_codes: basketProgrammeCodes,
+    }),
+  });
+}
+
 export function getAssessmentQuestions() {
   return request("/api/assessment/questions");
 }

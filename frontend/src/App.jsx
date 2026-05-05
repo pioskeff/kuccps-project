@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useState } from "react";
 import { ArrowRight, GraduationCap, RefreshCcw } from "lucide-react";
-import { getAcademicProfile, getAssessmentQuestions, getBasketRecommendation, getDiplomaProgrammes, getEligibleProgrammes, getProgrammeDetail, getSubjects, scoreAssessment } from "./api/client";
+import { generateGuidance, getAcademicProfile, getAssessmentQuestions, getBasketRecommendation, getDiplomaProgrammes, getEligibleProgrammes, getProgrammeDetail, getSubjects, scoreAssessment } from "./api/client";
 import AcademicProfile from "./components/AcademicProfile.jsx";
 import BasketStrategy from "./components/BasketStrategy.jsx";
 import CareerAssessment from "./components/CareerAssessment.jsx";
 import GradeGrid from "./components/GradeGrid.jsx";
+import GuidanceReport from "./components/GuidanceReport.jsx";
 import ProgrammeExplorer from "./components/ProgrammeExplorer.jsx";
 
 const DEFAULT_GRADES = {
@@ -35,11 +36,15 @@ export default function App() {
   const [assessmentResult, setAssessmentResult] = useState(null);
   const [assessmentLoading, setAssessmentLoading] = useState(false);
   const [assessmentError, setAssessmentError] = useState("");
+  const [guidanceReport, setGuidanceReport] = useState(null);
+  const [guidanceLoading, setGuidanceLoading] = useState(false);
+  const [guidanceError, setGuidanceError] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
   const requiredCount = useMemo(() => Object.values(grades).filter(Boolean).length, [grades]);
   const canCheck = requiredCount >= 7;
+  const canGenerateGuidance = canCheck && assessmentQuestions.length > 0 && Object.keys(assessmentAnswers).length === assessmentQuestions.length;
 
   useEffect(() => {
     getSubjects()
@@ -110,11 +115,13 @@ export default function App() {
       return [...current, programme].slice(0, 8);
     });
     setBasketRecommendation(null);
+    setGuidanceReport(null);
   }
 
   function removeFromBasket(programmeCode) {
     setBasket((current) => current.filter((item) => item.programme_code !== programmeCode));
     setBasketRecommendation(null);
+    setGuidanceReport(null);
   }
 
   async function recommendBasket() {
@@ -141,6 +148,7 @@ export default function App() {
   function answerAssessment(questionId, optionId) {
     setAssessmentAnswers((current) => ({ ...current, [questionId]: optionId }));
     setAssessmentResult(null);
+    setGuidanceReport(null);
   }
 
   async function scoreCareerAssessment() {
@@ -152,6 +160,30 @@ export default function App() {
       setAssessmentError(err.message);
     } finally {
       setAssessmentLoading(false);
+    }
+  }
+
+  async function buildGuidanceReport() {
+    if (!canGenerateGuidance) {
+      setGuidanceError("Complete grades and the full career assessment first.");
+      return;
+    }
+    setGuidanceLoading(true);
+    setGuidanceError("");
+    try {
+      const report = await generateGuidance({
+        grades,
+        assessmentAnswers,
+        basketProgrammeCodes: basket.map((programme) => programme.programme_code),
+      });
+      setGuidanceReport(report);
+      setAssessmentResult(report.career_profile);
+      if (report.basket_strategy) setBasketRecommendation(report.basket_strategy);
+      if (!profile) setProfile(report.academic_profile);
+    } catch (err) {
+      setGuidanceError(err.message);
+    } finally {
+      setGuidanceLoading(false);
     }
   }
 
@@ -213,6 +245,13 @@ export default function App() {
             error={assessmentError}
             onAnswer={answerAssessment}
             onScore={scoreCareerAssessment}
+          />
+          <GuidanceReport
+            report={guidanceReport}
+            loading={guidanceLoading}
+            error={guidanceError}
+            canGenerate={canGenerateGuidance}
+            onGenerate={buildGuidanceReport}
           />
           <ProgrammeExplorer
             query={query}

@@ -628,6 +628,102 @@ select {
   gap: 9px;
 }
 
+.guidancePanel {
+  display: grid;
+  gap: 14px;
+}
+
+.guidanceReport {
+  display: grid;
+  gap: 14px;
+}
+
+.providerBadge {
+  justify-self: start;
+  min-height: 30px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border-radius: 999px;
+  padding: 0 12px;
+  background: #e8eee5;
+  color: #1e3027;
+  font-weight: 900;
+}
+
+.guidanceSummary {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  padding: 14px;
+  border: 1px solid #d9dfd4;
+  border-radius: 8px;
+  background: #f1f6f0;
+}
+
+.guidanceSummary p {
+  margin: 0;
+  color: #39443d;
+  line-height: 1.5;
+}
+
+.guidanceSection {
+  display: grid;
+  gap: 10px;
+}
+
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.recommendationList,
+.careerPathGrid,
+.adviceList {
+  display: grid;
+  gap: 10px;
+}
+
+.recommendationCard,
+.careerPathCard {
+  display: grid;
+  gap: 7px;
+  padding: 12px;
+  border: 1px solid #e2e8df;
+  border-radius: 8px;
+  background: #fbfcfa;
+}
+
+.recommendationCard span,
+.recommendationCard p,
+.recommendationCard small,
+.careerPathCard p,
+.careerPathCard small {
+  color: #506058;
+}
+
+.recommendationCard p,
+.careerPathCard p {
+  margin: 0;
+}
+
+.recommendationCard em {
+  color: #126b4f;
+  font-style: normal;
+  font-weight: 800;
+}
+
+.adviceList span {
+  display: block;
+  padding: 10px;
+  border-radius: 6px;
+  background: #edf2ea;
+  color: #39443d;
+  line-height: 1.4;
+}
+
 .diplomaStrip {
   margin-top: 18px;
   padding-top: 16px;

@@ -6,6 +6,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.routes.academic import router as academic_router
 from app.routes.assessment import router as assessment_router
 from app.routes.basket import router as basket_router
+from app.routes.guidance import router as guidance_router
 from app.routes.programmes import router as programmes_router
 from app.routes.subjects import router as subjects_router
 
@@ -35,3 +36,4 @@ app.include_router(academic_router)
 app.include_router(programmes_router)
 app.include_router(basket_router)
 app.include_router(assessment_router)
+app.include_router(guidance_router)
