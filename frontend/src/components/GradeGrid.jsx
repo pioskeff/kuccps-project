@@ -23,7 +23,7 @@ export default function GradeGrid({ subjects, grades, onChange }) {
           <label key={subject.code} className="subjectRow">
             <span>
               <strong>{subject.name}</strong>
-              <small>Group {subject.group} · {subject.code}</small>
+              <small>Group {subject.group} - {subject.code}</small>
             </span>
             <select
               value={grades[subject.code] || ""}

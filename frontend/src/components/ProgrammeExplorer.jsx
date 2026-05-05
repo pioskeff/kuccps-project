@@ -35,7 +35,7 @@ export default function ProgrammeExplorer({
         </div>
         <button className="primaryButton" type="button" onClick={onRefresh} disabled={loading}>
           <Target size={18} />
-          Check
+          Refresh
         </button>
       </div>
 

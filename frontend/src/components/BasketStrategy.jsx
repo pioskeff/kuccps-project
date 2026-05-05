@@ -21,7 +21,7 @@ export default function BasketStrategy({
         </div>
         <button className="primaryButton" type="button" onClick={onRecommend} disabled={loading || basket.length === 0}>
           <BriefcaseBusiness size={18} />
-          Advise
+          Build strategy
         </button>
       </div>
 

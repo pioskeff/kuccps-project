@@ -21,7 +21,7 @@ export default function AcademicProfile({ profile }) {
       <div className="bestSeven">
         {profile.best_7_subjects.map((subject) => (
           <span key={subject.code}>
-            {subject.code}: {subject.grade} · {subject.points}
+            {subject.code}: {subject.grade} - {subject.points}
           </span>
         ))}
       </div>

@@ -34,7 +34,7 @@ export default function CareerAssessment({
       </div>
 
       <div className="assessmentProgress">
-        <span>Question {questions.length ? index + 1 : 0} of {questions.length} · {answered} answered</span>
+        <span>Question {questions.length ? index + 1 : 0} of {questions.length} - {answered} answered</span>
         <div>
           <i style={{ width: `${questions.length ? ((index + 1) / questions.length) * 100 : 0}%` }} />
         </div>
@@ -82,7 +82,7 @@ export default function CareerAssessment({
         <div className="careerResults">
           <div className="traitList">
             {result.top_traits.map((trait) => (
-              <span key={trait.trait}>{trait.trait.replaceAll("_", " ")} · {trait.score}</span>
+              <span key={trait.trait}>{trait.trait.replaceAll("_", " ")} - {trait.score}</span>
             ))}
           </div>
           <div className="careerMatchList">

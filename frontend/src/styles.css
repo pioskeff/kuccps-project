@@ -1,6 +1,6 @@
 :root {
   color: #17201b;
-  background: #f5f7f1;
+  background: #f6f4ee;
   font-family:
     Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
     sans-serif;
@@ -23,21 +23,30 @@ select {
 
 .appShell {
   min-height: 100vh;
-  padding: 20px;
+  padding: 18px;
+  background:
+    linear-gradient(180deg, #fbfaf6 0%, #f6f4ee 42%, #eef4f1 100%);
 }
 
 .topBar,
 .hero,
-.workspace {
-  max-width: 1220px;
+.workspace,
+.guidedWorkspace,
+.progressBand {
+  max-width: 1280px;
   margin: 0 auto;
 }
 
 .topBar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 22px;
+  margin-bottom: 14px;
+  padding: 12px 0;
+  backdrop-filter: blur(16px);
 }
 
 .brand {
@@ -48,7 +57,7 @@ select {
 
 .brand strong {
   display: block;
-  font-size: 1.2rem;
+  font-size: 1.22rem;
 }
 
 .brand span,
@@ -60,19 +69,20 @@ select {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, auto);
   gap: 24px;
-  align-items: end;
-  padding: 28px 0 24px;
-  border-top: 1px solid #d9dfd4;
-  border-bottom: 1px solid #d9dfd4;
+  align-items: center;
+  min-height: 280px;
+  padding: 34px 0 30px;
+  border-top: 1px solid #ded8cb;
+  border-bottom: 1px solid #ded8cb;
 }
 
 .hero h1 {
-  max-width: 760px;
+  max-width: 840px;
   margin: 0;
-  font-size: clamp(2rem, 5vw, 4.2rem);
-  line-height: 1;
+  font-size: 3.65rem;
+  line-height: 1.02;
   letter-spacing: 0;
 }
 
@@ -81,6 +91,12 @@ select {
   margin: 16px 0 0;
   color: #46534b;
   font-size: 1.05rem;
+}
+
+.heroActions {
+  display: grid;
+  gap: 10px;
+  justify-items: stretch;
 }
 
 .eyebrow {
@@ -98,6 +114,188 @@ select {
   padding-top: 18px;
 }
 
+.progressBand {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  padding: 16px 0 18px;
+}
+
+.progressBand div {
+  min-height: 86px;
+  display: grid;
+  align-content: center;
+  gap: 4px;
+  padding: 14px;
+  border: 1px solid #ddd7ca;
+  border-radius: 8px;
+  background: #fffefa;
+}
+
+.progressBand strong {
+  font-size: 1.55rem;
+}
+
+.progressBand span {
+  color: #59645f;
+  font-weight: 800;
+}
+
+.guidedWorkspace {
+  display: grid;
+  grid-template-columns: 330px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.journeyRail {
+  position: sticky;
+  top: 78px;
+  display: grid;
+  gap: 12px;
+}
+
+.journeyIntro {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  padding: 14px;
+  border: 1px solid #d7d0c2;
+  border-radius: 8px;
+  background: #fffefa;
+}
+
+.journeyIntro strong,
+.journeyIntro span {
+  display: block;
+}
+
+.journeyIntro span {
+  margin-top: 4px;
+  color: #59645f;
+  line-height: 1.4;
+}
+
+.journeyList {
+  display: grid;
+  gap: 8px;
+}
+
+.journeyStep {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  min-height: 92px;
+  padding: 12px;
+  border: 1px solid #ddd7ca;
+  border-radius: 8px;
+  background: #fffefa;
+  color: #17201b;
+  text-align: left;
+  cursor: pointer;
+}
+
+.journeyStep.active {
+  border-color: #0f6b5f;
+  box-shadow: inset 4px 0 0 #0f6b5f;
+}
+
+.journeyStep.ready {
+  background: #f0f7f3;
+}
+
+.journeyStep.locked {
+  opacity: 0.68;
+}
+
+.journeyStep small,
+.journeyStep strong,
+.journeyStep em {
+  display: block;
+}
+
+.journeyStep small {
+  color: #8b641d;
+  font-size: 0.72rem;
+  font-style: normal;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.journeyStep strong {
+  margin-top: 2px;
+}
+
+.journeyStep em {
+  margin-top: 4px;
+  color: #59645f;
+  font-size: 0.88rem;
+  font-style: normal;
+  line-height: 1.35;
+}
+
+.stage {
+  min-width: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.stageHeader {
+  padding: 18px;
+  border: 1px solid #d7d0c2;
+  border-radius: 8px;
+  background: #17352f;
+  color: #fffefa;
+}
+
+.stageHeader h2 {
+  margin: 0;
+  font-size: 1.65rem;
+}
+
+.stageHeader p:not(.eyebrow) {
+  max-width: 720px;
+  margin: 8px 0 0;
+  color: #dce7e2;
+}
+
+.stageHeader .eyebrow {
+  color: #f0c46a;
+}
+
+.stageGrid {
+  display: grid;
+  gap: 14px;
+}
+
+.stageGrid.twoColumn {
+  grid-template-columns: minmax(300px, 0.95fr) minmax(280px, 0.65fr);
+  align-items: start;
+}
+
+.stageStack {
+  display: grid;
+  gap: 14px;
+}
+
+.guideCard {
+  display: grid;
+  gap: 12px;
+}
+
+.guideCard h3,
+.guideCard p {
+  margin: 0;
+}
+
+.guideCard p {
+  color: #506058;
+  line-height: 1.55;
+}
+
 .leftColumn,
 .rightColumn {
   display: grid;
@@ -107,10 +305,10 @@ select {
 
 .panel {
   background: #ffffff;
-  border: 1px solid #dfe5dc;
+  border: 1px solid #ddd7ca;
   border-radius: 8px;
   padding: 18px;
-  box-shadow: 0 10px 28px rgba(31, 45, 36, 0.06);
+  box-shadow: 0 14px 32px rgba(31, 45, 36, 0.06);
 }
 
 .panelHeader {
@@ -187,7 +385,7 @@ select {
 }
 
 .primaryButton {
-  background: #126b4f;
+  background: #0f6b5f;
   color: #fff;
 }
 
@@ -197,7 +395,7 @@ select {
 }
 
 .ghostButton {
-  background: #e8eee5;
+  background: #efe8da;
   color: #1e3027;
 }
 
@@ -226,7 +424,7 @@ select {
   gap: 4px;
   padding: 14px;
   border-radius: 6px;
-  background: #f1f6f0;
+  background: #f0f7f3;
 }
 
 .metric strong {
@@ -308,6 +506,7 @@ select {
   padding: 14px;
   border-radius: 8px;
   border: 1px solid #e2e8df;
+  background: #fffefa;
 }
 
 .programmeCard h3 {
@@ -568,9 +767,9 @@ select {
 }
 
 .tapOption.selected {
-  border-color: #126b4f;
+  border-color: #0f6b5f;
   background: #d9f3e7;
-  color: #126b4f;
+  color: #0f6b5f;
 }
 
 .assessmentNav {
@@ -811,8 +1010,26 @@ select {
   }
 
   .hero,
-  .workspace {
+  .workspace,
+  .guidedWorkspace,
+  .stageGrid.twoColumn {
     grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: auto;
+  }
+
+  .hero h1 {
+    font-size: 2.25rem;
+  }
+
+  .progressBand {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .journeyRail {
+    position: static;
   }
 
   .heroButton {
@@ -835,6 +1052,35 @@ select {
   }
 }
 
+@media (max-width: 560px) {
+  .appShell {
+    padding: 10px;
+  }
+
+  .topBar,
+  .panelHeader,
+  .detailHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 1.95rem;
+  }
+
+  .progressBand {
+    grid-template-columns: 1fr;
+  }
+
+  .journeyStep {
+    min-height: auto;
+  }
+
+  .metricStrip {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media print {
   body {
     background: #fff;
@@ -843,6 +1089,9 @@ select {
   .topBar,
   .hero,
   .leftColumn,
+  .progressBand,
+  .journeyRail,
+  .stageHeader,
   .programmeExplorer,
   .explorer,
   .basketPanel,
