@@ -69,6 +69,24 @@ Or create `backend/.env` using `backend/.env.example` as the template.
 
 If Gemini is unavailable, the system falls back to the local mock counselor so the app keeps working.
 
+## Environment Variables
+
+Backend:
+
+```text
+LLM_PROVIDER=mock or gemini
+GEMINI_API_KEY=only needed when LLM_PROVIDER=gemini
+GEMINI_MODEL=gemini-2.5-flash-lite
+ALLOWED_ORIGINS=http://localhost:5173,http://127.0.0.1:5173
+NJIA_VERSION=0.3.0
+```
+
+Frontend:
+
+```text
+VITE_API_BASE_URL=http://127.0.0.1:8000
+```
+
 ## Frontend Setup
 
 In a second terminal:
@@ -101,6 +119,51 @@ cd /d "C:\Users\Pio Skeff\Documents\KUCCPS PROJECT\frontend"
 npm run build
 ```
 
+## Deployment Notes
+
+Backend on Render:
+
+1. Create a Render web service from this repository.
+2. Keep the root directory as the repo root.
+3. Build command:
+
+```text
+pip install -r backend/requirements.txt
+```
+
+4. Start command:
+
+```text
+uvicorn app.main:app --app-dir backend --host 0.0.0.0 --port $PORT
+```
+
+5. Set environment variables in Render. Keep `GEMINI_API_KEY` in Render's dashboard, never in Git.
+
+Frontend on Vercel:
+
+1. Set the Vercel project root to `frontend`.
+2. Build command:
+
+```text
+npm run build
+```
+
+3. Output directory:
+
+```text
+dist
+```
+
+4. Set `VITE_API_BASE_URL` to the Render backend URL.
+5. Update backend `ALLOWED_ORIGINS` to include the Vercel URL.
+
+Public deployment check:
+
+```text
+GET /api/health
+GET /api/config/public
+```
+
 ## Demo Flow
 
 1. Start backend and frontend.
@@ -122,3 +185,4 @@ npm run build
 - Phase 6: 80,000 Hours-style career assessment.
 - Phase 7: Agentic counselor with mock and Gemini providers.
 - Phase 8: Demo-ready polish, print report, and runbook.
+- Phase 9: Deployment readiness, environment config, and production runbook.
