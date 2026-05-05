@@ -1,4 +1,5 @@
 import unittest
+from unittest.mock import patch
 
 from app.agents.orchestrator import generate_guidance
 from app.services.api_facade import evaluate_degree_programmes
@@ -40,7 +41,8 @@ class GuidanceAgentTests(unittest.TestCase):
     def test_guidance_generates_structured_report_without_paid_llm(self):
         programmes = evaluate_degree_programmes(SAMPLE_GRADES, limit=4, query="computer")["results"]
         codes = [programme["programme_code"] for programme in programmes[:4]]
-        report = generate_guidance(SAMPLE_GRADES, SAMPLE_ANSWERS, codes)
+        with patch.dict("os.environ", {"LLM_PROVIDER": "mock"}, clear=False):
+            report = generate_guidance(SAMPLE_GRADES, SAMPLE_ANSWERS, codes)
 
         self.assertEqual(report["provider"], "mock")
         self.assertIn("academic_profile", report)
@@ -51,7 +53,8 @@ class GuidanceAgentTests(unittest.TestCase):
         self.assertIsNotNone(report["basket_strategy"])
 
     def test_guidance_handles_missing_basket(self):
-        report = generate_guidance(SAMPLE_GRADES, SAMPLE_ANSWERS, [])
+        with patch.dict("os.environ", {"LLM_PROVIDER": "mock"}, clear=False):
+            report = generate_guidance(SAMPLE_GRADES, SAMPLE_ANSWERS, [])
         self.assertEqual(report["provider"], "mock")
         self.assertIsNone(report["basket_strategy"])
         self.assertTrue(any("No basket" in warning for warning in report["warnings"]))

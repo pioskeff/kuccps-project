@@ -1,4 +1,4 @@
-import { Bot, CheckCircle2, Route, ShieldAlert, Sparkles } from "lucide-react";
+import { Bot, CheckCircle2, Printer, Route, ShieldAlert, Sparkles } from "lucide-react";
 
 export default function GuidanceReport({
   report,
@@ -7,6 +7,10 @@ export default function GuidanceReport({
   canGenerate,
   onGenerate,
 }) {
+  function printReport() {
+    window.print();
+  }
+
   return (
     <section className="panel guidancePanel">
       <div className="panelHeader">
@@ -14,10 +18,18 @@ export default function GuidanceReport({
           <p className="eyebrow">Agentic counselor</p>
           <h2>Personal guidance report</h2>
         </div>
-        <button className="primaryButton" type="button" onClick={onGenerate} disabled={loading || !canGenerate}>
-          <Bot size={18} />
-          Generate
-        </button>
+        <div className="buttonCluster">
+          {report && (
+            <button className="ghostButton" type="button" onClick={printReport}>
+              <Printer size={18} />
+              Print
+            </button>
+          )}
+          <button className="primaryButton" type="button" onClick={onGenerate} disabled={loading || !canGenerate}>
+            <Bot size={18} />
+            Generate
+          </button>
+        </div>
       </div>
 
       {!canGenerate && (

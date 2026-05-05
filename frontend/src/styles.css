@@ -179,6 +179,13 @@ select {
   font-weight: 800;
 }
 
+.buttonCluster {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
 .primaryButton {
   background: #126b4f;
   color: #fff;
@@ -825,5 +832,54 @@ select {
 
   .programmeMeta {
     justify-content: flex-start;
+  }
+}
+
+@media print {
+  body {
+    background: #fff;
+  }
+
+  .topBar,
+  .hero,
+  .leftColumn,
+  .programmeExplorer,
+  .explorer,
+  .basketPanel,
+  .assessmentPanel,
+  .panelHeader button,
+  .providerBadge {
+    display: none !important;
+  }
+
+  .appShell {
+    padding: 0;
+  }
+
+  .workspace,
+  .rightColumn {
+    display: block;
+    max-width: none;
+    padding: 0;
+  }
+
+  .panel {
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .guidancePanel {
+    display: block;
+  }
+
+  .guidanceReport {
+    gap: 12px;
+  }
+
+  .recommendationCard,
+  .careerPathCard,
+  .guidanceSummary {
+    break-inside: avoid;
   }
 }
