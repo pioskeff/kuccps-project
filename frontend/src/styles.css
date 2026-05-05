@@ -264,6 +264,31 @@ select {
   outline: 0;
 }
 
+.filterGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.filterGrid label {
+  display: grid;
+  gap: 5px;
+}
+
+.filterGrid span {
+  color: #617067;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.filterGrid input {
+  min-height: 38px;
+  border: 1px solid #cbd4c7;
+  border-radius: 6px;
+  padding: 0 10px;
+}
+
 .programmeList {
   display: grid;
   gap: 10px;
@@ -283,8 +308,15 @@ select {
   font-size: 1rem;
 }
 
-.programmeCard p {
+.programmeCard p,
+.programmeCard small {
   margin: 6px 0 0;
+}
+
+.programmeCard small {
+  display: block;
+  color: #506058;
+  line-height: 1.4;
 }
 
 .programmeMeta {
@@ -314,6 +346,38 @@ select {
 .badge.not_eligible {
   background: #ffe0e0;
   color: #8a1d1d;
+}
+
+.trend {
+  gap: 5px;
+}
+
+.trend.rising {
+  background: #ffe3d1;
+  color: #914315;
+}
+
+.trend.falling {
+  background: #d9f3e7;
+  color: #126b4f;
+}
+
+.trend.stable,
+.trend.unknown {
+  background: #e8eee5;
+}
+
+.iconButton {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #cbd4c7;
+  border-radius: 6px;
+  background: #fff;
+  color: #17201b;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
 }
 
 .diplomaStrip {
@@ -348,6 +412,48 @@ select {
   color: #8a1d1d;
 }
 
+.detailPanel {
+  position: sticky;
+  bottom: 0;
+  margin-top: 18px;
+  padding: 16px;
+  border: 1px solid #cbd4c7;
+  border-radius: 8px;
+  background: #fbfcfa;
+  box-shadow: 0 12px 28px rgba(31, 45, 36, 0.1);
+}
+
+.detailHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.detailHeader h3 {
+  margin: 0;
+}
+
+.detailGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.detailGrid span,
+.requirementBlock span {
+  display: grid;
+  gap: 3px;
+  padding: 10px;
+  border-radius: 6px;
+  background: #edf2ea;
+}
+
+.requirementBlock {
+  display: grid;
+  gap: 8px;
+}
+
 @media (max-width: 860px) {
   .appShell {
     padding: 14px;
@@ -363,6 +469,11 @@ select {
   }
 
   .programmeCard {
+    grid-template-columns: 1fr;
+  }
+
+  .filterGrid,
+  .detailGrid {
     grid-template-columns: 1fr;
   }
 

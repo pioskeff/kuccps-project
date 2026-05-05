@@ -11,6 +11,7 @@ from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
 DEGREE_PDF = ROOT / "DEGREE_PROGRAMMES_2025.pdf"
+DEGREE_CUTOFFS_PDF = ROOT / "DEGREE_CUTOFFS_14_07_2025.pdf"
 DIPLOMA_PDF = ROOT / "Diploma_Requirements_and_Programmes.pdf"
 RAW_DIR = ROOT / "data" / "raw"
 EXTRACTED_DIR = ROOT / "data" / "extracted"
@@ -23,6 +24,8 @@ SUBJECT_REQ_RE = re.compile(
 YEAR_VALUE = r"\d{1,2}(?:\.\d{1,3})?"
 YEAR_PAIR_RE = re.compile(rf"(?P<c2023>{YEAR_VALUE}|-)\s*(?P<c2022>{YEAR_VALUE}|-)")
 ROW_START_RE = re.compile(r"(?m)(?=^\s*\d+\s*\d{4}[A-Z0-9]\d{2}\b)")
+CUTOFF_ROW_START_RE = re.compile(r"(?=(?P<row>\d{1,3})(?P<code>\d{4}[A-Z0-9]\d{2})(?=[A-Z]))")
+CUTOFF_YEARS = tuple(str(year) for year in range(2018, 2025))
 
 
 SUBJECT_ALIASES = {
@@ -130,6 +133,20 @@ class ParsedDiplomaBlock:
     warnings: list[str]
 
 
+@dataclass
+class ParsedDegreeCutoffProgramme:
+    source: str
+    source_page: int
+    row_number: int | None
+    programme_code: str | None
+    institution_name: str | None
+    programme_name: str | None
+    cutoffs: dict[str, float | None]
+    raw_text: str
+    confidence: str
+    warnings: list[str]
+
+
 def clean_text(text: str) -> str:
     text = text.replace("\u00a0", " ")
     text = re.sub(r"[ \t]+", " ", text)
@@ -204,6 +221,28 @@ def split_degree_rows(page_text: str) -> Iterable[str]:
             yield part
 
 
+def split_cutoff_rows(page_text: str) -> Iterable[str]:
+    body = re.sub(r"2025/2026 DEGREE PROGRAMME CUT OFFS.*?ISO 9001:2015 Certified", " ", page_text, flags=re.S)
+    body = re.sub(
+        r"#PROG CODEINSTITUTION NAME PROGRAMME NAME 2018 CUTOFF2019 CUTOFF2020 CUTOFF2021 CUTOFF2022 CUTOFF2023 CUTOFF2024 CUTOFF",
+        " ",
+        body,
+    )
+    body = re.sub(r"\s+", " ", body).strip()
+    raw_matches = list(CUTOFF_ROW_START_RE.finditer(body))
+    matches = []
+    for match in raw_matches:
+        if matches and match.start() - matches[-1].start() < 30:
+            continue
+        matches.append(match)
+    for index, match in enumerate(matches):
+        start = match.start()
+        end = matches[index + 1].start() if index + 1 < len(matches) else len(body)
+        chunk = body[start:end].strip()
+        if chunk:
+            yield chunk
+
+
 def first_programme_index(words: list[str]) -> int | None:
     for index, word in enumerate(words):
         if word in PROGRAMME_STARTERS:
@@ -237,6 +276,131 @@ def split_institution_programme(before_cutoff: str) -> tuple[str | None, str | N
     programme = " ".join(words[best_index:])
     warnings.append("heuristic_institution_split")
     return institution, programme, warnings
+
+
+def parse_cutoff_compact_values(text: str, expected: int = 7) -> tuple[list[float | None], int] | None:
+    compact = re.sub(r"\s+", "", text)
+
+    def candidates_at(index: int) -> list[tuple[float | None, int, int]]:
+        if index >= len(compact):
+            return []
+        if compact[index] == "-":
+            return [(None, index + 1, 2)]
+
+        candidates = []
+        for end in range(index + 1, min(len(compact), index + 7) + 1):
+            token = compact[index:end]
+            if not re.fullmatch(r"\d{1,2}(?:\.\d{1,3})?", token):
+                continue
+            if "." not in token and len(token) > 2:
+                continue
+            value = float(token)
+            if 10 <= value <= 48:
+                decimals = len(token.split(".", 1)[1]) if "." in token else 0
+                score = 10 + decimals
+                candidates.append((value, end, score))
+        return candidates
+
+    from functools import lru_cache
+
+    @lru_cache(maxsize=None)
+    def parse_from(index: int, remaining: int):
+        if remaining == 0:
+            return ([], 0)
+        best = None
+        for value, end, score in candidates_at(index):
+            parsed = parse_from(end, remaining - 1)
+            if parsed is None:
+                continue
+            values, child_score = parsed
+            candidate = ([value] + values, score + child_score)
+            if best is None or candidate[1] > best[1]:
+                best = candidate
+        return best
+
+    for start in range(0, len(compact)):
+        parsed = parse_from(start, expected)
+        if parsed is not None:
+            values, _score = parsed
+            raw_prefix = compact[:start]
+            prefix_end = _find_prefix_end(text, raw_prefix)
+            return values, prefix_end
+    return None
+
+
+def _find_prefix_end(original: str, compact_prefix: str) -> int:
+    if not compact_prefix:
+        return 0
+    compact_seen = []
+    for index, char in enumerate(original):
+        if not char.isspace():
+            compact_seen.append(char)
+        if "".join(compact_seen) == compact_prefix:
+            return index + 1
+    return len(original)
+
+
+def parse_cutoff_row(raw: str, page_number: int) -> ParsedDegreeCutoffProgramme:
+    warnings = []
+    flattened = re.sub(r"\s+", " ", raw).strip()
+    start_match = re.match(r"^(?P<row>\d{1,3})(?P<code>\d{4}[A-Z0-9]\d{2})(?P<rest>.+)$", flattened)
+    if not start_match:
+        return ParsedDegreeCutoffProgramme(
+            source=DEGREE_CUTOFFS_PDF.name,
+            source_page=page_number,
+            row_number=None,
+            programme_code=None,
+            institution_name=None,
+            programme_name=None,
+            cutoffs={year: None for year in CUTOFF_YEARS},
+            raw_text=raw,
+            confidence="low",
+            warnings=["cutoff_row_start_not_parsed"],
+        )
+
+    rest = start_match.group("rest").strip()
+    parsed_cutoffs = parse_cutoff_compact_values(rest, len(CUTOFF_YEARS))
+    if parsed_cutoffs is None:
+        before_cutoffs = rest
+        cutoff_values = [None for _year in CUTOFF_YEARS]
+        warnings.append("cutoff_history_not_parsed")
+    else:
+        cutoff_values, split_index = parsed_cutoffs
+        before_cutoffs = rest[:split_index].strip()
+
+    institution, programme, split_warnings = split_institution_programme(before_cutoffs)
+    warnings.extend(split_warnings)
+    if not institution:
+        warnings.append("institution_name_missing")
+    if not programme:
+        warnings.append("programme_name_missing")
+
+    confidence = "high"
+    if warnings:
+        confidence = "medium"
+    if any(w in warnings for w in ["cutoff_row_start_not_parsed", "cutoff_history_not_parsed", "programme_name_missing"]):
+        confidence = "low"
+
+    return ParsedDegreeCutoffProgramme(
+        source=DEGREE_CUTOFFS_PDF.name,
+        source_page=page_number,
+        row_number=int(start_match.group("row")),
+        programme_code=start_match.group("code"),
+        institution_name=institution,
+        programme_name=programme,
+        cutoffs={year: value for year, value in zip(CUTOFF_YEARS, cutoff_values)},
+        raw_text=raw,
+        confidence=confidence,
+        warnings=warnings,
+    )
+
+
+def parse_degree_cutoff_programmes(pages: list[str]) -> list[ParsedDegreeCutoffProgramme]:
+    rows = []
+    for page_number, text in enumerate(pages, start=1):
+        for raw_row in split_cutoff_rows(text):
+            rows.append(parse_cutoff_row(raw_row, page_number))
+    return rows
 
 
 def parse_degree_row(raw: str, page_number: int) -> ParsedDegreeProgramme:
@@ -415,12 +579,17 @@ def write_json(path: Path, data) -> None:
 
 
 def build_validation_summary(
-    degree_programmes: list[ParsedDegreeProgramme], diploma_blocks: list[ParsedDiplomaBlock]
+    degree_programmes: list[dict], diploma_blocks: list[ParsedDiplomaBlock], degree_cutoffs: list[ParsedDegreeCutoffProgramme]
 ) -> dict:
     degree_warning_counts: dict[str, int] = {}
     for row in degree_programmes:
-        for warning in row.warnings:
+        for warning in row.get("warnings", []):
             degree_warning_counts[warning] = degree_warning_counts.get(warning, 0) + 1
+
+    cutoff_warning_counts: dict[str, int] = {}
+    for row in degree_cutoffs:
+        for warning in row.warnings:
+            cutoff_warning_counts[warning] = cutoff_warning_counts.get(warning, 0) + 1
 
     diploma_warning_counts: dict[str, int] = {}
     for block in diploma_blocks:
@@ -430,13 +599,18 @@ def build_validation_summary(
     return {
         "degree": {
             "total_rows": len(degree_programmes),
-            "confidence_counts": count_by_confidence(row.confidence for row in degree_programmes),
+            "confidence_counts": count_by_confidence(row.get("confidence", "unknown") for row in degree_programmes),
             "warning_counts": degree_warning_counts,
             "sample_low_confidence": [
-                asdict(row)
+                row
                 for row in degree_programmes
-                if row.confidence == "low"
+                if row.get("confidence") == "low"
             ][:10],
+        },
+        "degree_cutoffs": {
+            "total_rows": len(degree_cutoffs),
+            "confidence_counts": count_by_confidence(row.confidence for row in degree_cutoffs),
+            "warning_counts": cutoff_warning_counts,
         },
         "diploma": {
             "total_blocks": len(diploma_blocks),
@@ -463,28 +637,88 @@ def count_by_confidence(values: Iterable[str]) -> dict[str, int]:
     return counts
 
 
+def merge_degree_cutoffs_with_requirements(
+    cutoff_rows: list[ParsedDegreeCutoffProgramme], requirement_rows: list[ParsedDegreeProgramme]
+) -> list[dict]:
+    requirements_by_code = {row.programme_code: row for row in requirement_rows if row.programme_code}
+    merged = []
+    for row in cutoff_rows:
+        requirement_row = requirements_by_code.get(row.programme_code)
+        warnings = list(row.warnings)
+        if requirement_row is None:
+            warnings.append("requirements_not_found_in_old_pdf")
+            subject_requirements = []
+            raw_requirement_text = ""
+            requirement_confidence = "missing"
+        else:
+            subject_requirements = requirement_row.subject_requirements
+            raw_requirement_text = requirement_row.raw_requirement_text
+            requirement_confidence = requirement_row.confidence
+            warnings.extend(f"requirements:{warning}" for warning in requirement_row.warnings)
+
+        confidence = row.confidence
+        if "requirements_not_found_in_old_pdf" in warnings and confidence == "high":
+            confidence = "medium"
+        if row.confidence == "low":
+            confidence = "low"
+
+        merged.append(
+            {
+                "source": row.source,
+                "source_page": row.source_page,
+                "row_number": row.row_number,
+                "programme_code": row.programme_code,
+                "institution_name": row.institution_name,
+                "programme_name": row.programme_name,
+                "cutoff_2024": row.cutoffs.get("2024"),
+                "cutoff_2023": row.cutoffs.get("2023"),
+                "cutoff_2022": row.cutoffs.get("2022"),
+                "cutoffs": row.cutoffs,
+                "subject_requirements": subject_requirements,
+                "raw_requirement_text": raw_requirement_text,
+                "requirement_confidence": requirement_confidence,
+                "raw_text": row.raw_text,
+                "confidence": confidence,
+                "warnings": warnings,
+            }
+        )
+    return merged
+
+
 def main() -> None:
     ensure_dirs()
 
     degree_pages = extract_pdf_pages(DEGREE_PDF)
+    degree_cutoff_pages = extract_pdf_pages(DEGREE_CUTOFFS_PDF) if DEGREE_CUTOFFS_PDF.exists() else []
     diploma_pages = extract_pdf_pages(DIPLOMA_PDF)
 
     save_raw_pages("degree_programmes_2025", degree_pages)
+    if degree_cutoff_pages:
+        save_raw_pages("degree_cutoffs_14_07_2025", degree_cutoff_pages)
     save_raw_pages("diploma_requirements_and_programmes", diploma_pages)
 
-    degree_programmes = parse_degree_programmes(degree_pages)
+    degree_requirement_programmes = parse_degree_programmes(degree_pages)
+    degree_cutoff_programmes = parse_degree_cutoff_programmes(degree_cutoff_pages) if degree_cutoff_pages else []
+    degree_programmes = (
+        merge_degree_cutoffs_with_requirements(degree_cutoff_programmes, degree_requirement_programmes)
+        if degree_cutoff_programmes
+        else [asdict(row) for row in degree_requirement_programmes]
+    )
     diploma_blocks = parse_diploma_blocks(diploma_pages)
 
-    write_json(EXTRACTED_DIR / "degree_programmes_2025.json", [asdict(row) for row in degree_programmes])
+    write_json(EXTRACTED_DIR / "degree_requirements_2025.json", [asdict(row) for row in degree_requirement_programmes])
+    if degree_cutoff_programmes:
+        write_json(EXTRACTED_DIR / "degree_cutoffs_14_07_2025.json", [asdict(row) for row in degree_cutoff_programmes])
+    write_json(EXTRACTED_DIR / "degree_programmes_2025.json", degree_programmes)
     write_json(EXTRACTED_DIR / "diploma_requirement_blocks.json", [asdict(block) for block in diploma_blocks])
 
     normalized = {
-        "degree_programmes": [asdict(row) for row in degree_programmes],
+        "degree_programmes": degree_programmes,
         "diploma_requirement_blocks": [asdict(block) for block in diploma_blocks],
     }
     write_json(NORMALIZED_DIR / "programmes_phase0.json", normalized)
 
-    summary = build_validation_summary(degree_programmes, diploma_blocks)
+    summary = build_validation_summary(degree_programmes, diploma_blocks, degree_cutoff_programmes)
     write_json(NORMALIZED_DIR / "phase0_validation_summary.json", summary)
 
     print(json.dumps(summary, indent=2, ensure_ascii=False))

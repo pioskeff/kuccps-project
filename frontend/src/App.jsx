@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { ArrowRight, GraduationCap, RefreshCcw } from "lucide-react";
-import { getAcademicProfile, getDiplomaProgrammes, getEligibleProgrammes, getSubjects } from "./api/client";
+import { getAcademicProfile, getDiplomaProgrammes, getEligibleProgrammes, getProgrammeDetail, getSubjects } from "./api/client";
 import AcademicProfile from "./components/AcademicProfile.jsx";
 import GradeGrid from "./components/GradeGrid.jsx";
 import ProgrammeExplorer from "./components/ProgrammeExplorer.jsx";
@@ -22,6 +22,8 @@ export default function App() {
   const [programmes, setProgrammes] = useState(null);
   const [diplomas, setDiplomas] = useState([]);
   const [query, setQuery] = useState("");
+  const [filters, setFilters] = useState({ status: "all", trend: "all", institution: "" });
+  const [selectedProgramme, setSelectedProgramme] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
@@ -59,7 +61,7 @@ export default function App() {
     try {
       const [nextProfile, nextProgrammes] = await Promise.all([
         getAcademicProfile(grades),
-        getEligibleProgrammes({ grades, limit: 80, query }),
+        getEligibleProgrammes({ grades, limit: 80, query, ...filters }),
       ]);
       setProfile(nextProfile);
       setProgrammes(nextProgrammes);
@@ -67,6 +69,19 @@ export default function App() {
       setError(err.message);
     } finally {
       setLoading(false);
+    }
+  }
+
+  function updateFilter(key, value) {
+    setFilters((current) => ({ ...current, [key]: value }));
+  }
+
+  async function selectProgramme(programmeCode) {
+    setError("");
+    try {
+      setSelectedProgramme(await getProgrammeDetail(programmeCode));
+    } catch (err) {
+      setError(err.message);
     }
   }
 
@@ -115,11 +130,16 @@ export default function App() {
           <ProgrammeExplorer
             query={query}
             onQueryChange={setQuery}
+            filters={filters}
+            onFilterChange={updateFilter}
             results={programmes}
             diplomas={diplomas}
             loading={loading}
             error={error}
             onRefresh={checkProgrammes}
+            selectedProgramme={selectedProgramme}
+            onSelectProgramme={selectProgramme}
+            onCloseDetail={() => setSelectedProgramme(null)}
           />
         </div>
       </div>

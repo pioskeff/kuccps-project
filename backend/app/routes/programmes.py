@@ -5,10 +5,12 @@ from fastapi import APIRouter, HTTPException, Query
 from app.models.schemas import (
     EligibleProgrammesRequest,
     EligibleProgrammesResponse,
+    ProgrammeDetailResponse,
     ProgrammeSummaryResponse,
 )
 from app.services.api_facade import (
     evaluate_degree_programmes,
+    get_degree_programme_detail,
     list_degree_programmes,
     list_diploma_blocks,
 )
@@ -33,6 +35,14 @@ def diploma_programmes(
     return list_diploma_blocks(limit=limit, query=query)
 
 
+@router.get("/degree/{programme_code}", response_model=ProgrammeDetailResponse)
+def degree_programme_detail(programme_code: str) -> dict:
+    detail = get_degree_programme_detail(programme_code)
+    if detail is None:
+        raise HTTPException(status_code=404, detail="Programme not found")
+    return detail
+
+
 @router.post("/eligible", response_model=EligibleProgrammesResponse)
 def eligible_programmes(payload: EligibleProgrammesRequest) -> dict:
     if payload.level == "diploma":
@@ -52,6 +62,9 @@ def eligible_programmes(payload: EligibleProgrammesRequest) -> dict:
             include_not_eligible=payload.include_not_eligible,
             mean_grade=payload.mean_grade,
             query=payload.query,
+            status=payload.status,
+            institution=payload.institution,
+            trend=payload.trend,
         )
     except (KeyError, ValueError) as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc

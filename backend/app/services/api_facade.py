@@ -1,6 +1,7 @@
 from __future__ import annotations
 
-from .data_loader import load_degree_programmes, load_diploma_requirement_blocks, search_text_matches
+from .cutoffs import latest_trend
+from .data_loader import find_degree_programme, load_degree_programmes, load_diploma_requirement_blocks, search_text_matches
 from .eligibility import evaluate_degree_programme
 from .grades import best_7_aggregate_points, best_subjects_by_points, mean_grade_band, normalize_grades
 from .requirements import from_extracted_subject_requirements, requirement_group_to_dict
@@ -39,8 +40,11 @@ def degree_programme_summary(row: dict) -> dict:
         "programme_name": row["programme_name"],
         "level": "degree",
         "category": None,
+        "cutoff_2024": row.get("cutoff_2024"),
         "cutoff_2023": row.get("cutoff_2023"),
         "cutoff_2022": row.get("cutoff_2022"),
+        "cutoffs": row.get("cutoffs"),
+        "cutoff_trend": latest_trend(row),
         "requirements": [requirement_group_to_dict(group) for group in requirements],
         "source_page": row.get("source_page"),
         "confidence": row.get("confidence", "unknown"),
@@ -52,6 +56,44 @@ def list_degree_programmes(limit: int = 100, query: str | None = None) -> list[d
     return [degree_programme_summary(row) for row in rows[:limit]]
 
 
+def get_degree_programme_detail(programme_code: str) -> dict | None:
+    row = find_degree_programme(programme_code)
+    if row is None:
+        return None
+    return {
+        **degree_programme_summary(row),
+        "raw_requirement_text": row.get("raw_requirement_text"),
+        "raw_text": row.get("raw_text"),
+        "warnings": row.get("warnings", []),
+    }
+
+
+def _row_matches_filters(row: dict, institution: str | None, trend: str) -> bool:
+    if institution and institution.casefold() not in str(row.get("institution_name", "")).casefold():
+        return False
+    if trend != "all":
+        row_trend = latest_trend(row)["direction"]
+        if row_trend != trend:
+            return False
+    return True
+
+
+def _eligibility_explanation(result: str, row: dict, reasons: list[str]) -> str:
+    if reasons:
+        return "; ".join(reasons)
+    if result == "eligible":
+        return "Your calculated cluster score meets or beats the latest cutoff."
+    if result == "borderline":
+        return "You are within 3 points of the latest cutoff; this is possible but competitive."
+    if result == "stretch":
+        return "You are within 6 points of the latest cutoff; keep it as an ambitious option."
+    if result == "eligible_requirements_only":
+        return "You meet the listed minimum subject requirements; this row does not expose a full 4-subject cluster for cutoff comparison."
+    if result == "unknown":
+        return "There is not enough cutoff or cluster data to classify this programme confidently."
+    return "Your grades do not currently meet the listed requirements or cutoff band."
+
+
 def evaluate_degree_programmes(
     grades: dict[str, str],
     *,
@@ -59,10 +101,17 @@ def evaluate_degree_programmes(
     include_not_eligible: bool = False,
     mean_grade: str | None = None,
     query: str | None = None,
+    status: str = "all",
+    institution: str | None = None,
+    trend: str = "all",
 ) -> dict:
     academic_profile = build_academic_profile(grades)
     effective_mean_grade = mean_grade or academic_profile["mean_grade_band"]
-    rows = [row for row in load_degree_programmes() if search_text_matches(row, query)]
+    rows = [
+        row
+        for row in load_degree_programmes()
+        if search_text_matches(row, query) and _row_matches_filters(row, institution, trend)
+    ]
     results = []
 
     for row in rows:
@@ -75,13 +124,17 @@ def evaluate_degree_programmes(
         )
         if not include_not_eligible and evaluation.status == "not_eligible":
             continue
+        if status != "all" and evaluation.status != status:
+            continue
         summary = degree_programme_summary(row)
         cluster_score = evaluation.cluster_score
+        reasons = list(evaluation.reasons)
         results.append(
             {
                 **summary,
                 "status": evaluation.status,
-                "reasons": list(evaluation.reasons),
+                "reasons": reasons,
+                "explanation": _eligibility_explanation(evaluation.status, row, reasons),
                 "cluster_score": cluster_score.score if cluster_score else None,
                 "raw_cluster_points": cluster_score.raw_cluster_points if cluster_score else None,
                 "aggregate_points": cluster_score.aggregate_points if cluster_score else None,
@@ -109,8 +162,11 @@ def list_diploma_blocks(limit: int = 100, query: str | None = None) -> list[dict
                 "programme_name": programme,
                 "level": "diploma",
                 "category": block["category"],
+                "cutoff_2024": None,
                 "cutoff_2023": None,
                 "cutoff_2022": None,
+                "cutoffs": None,
+                "cutoff_trend": {"direction": "unknown", "delta": None, "label": "trend unknown"},
                 "requirements": [],
                 "source_page": block.get("source_page"),
                 "confidence": block.get("confidence", "unknown"),

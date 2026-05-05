@@ -44,8 +44,11 @@ class ProgrammeSummaryResponse(BaseModel):
     programme_name: str
     level: Literal["degree", "diploma"]
     category: str | None = None
+    cutoff_2024: float | None = None
     cutoff_2023: float | None = None
     cutoff_2022: float | None = None
+    cutoffs: dict[str, float | None] | None = None
+    cutoff_trend: dict | None = None
     requirements: list[RequirementGroupResponse] = Field(default_factory=list)
     source_page: int | None = None
     confidence: str
@@ -54,6 +57,7 @@ class ProgrammeSummaryResponse(BaseModel):
 class ProgrammeEligibilityResponse(ProgrammeSummaryResponse):
     status: str
     reasons: list[str]
+    explanation: str
     cluster_score: float | None = None
     raw_cluster_points: int | None = None
     aggregate_points: int | None = None
@@ -66,6 +70,15 @@ class EligibleProgrammesRequest(GradeInput):
     include_not_eligible: bool = False
     mean_grade: str | None = None
     query: str | None = None
+    status: Literal["all", "eligible", "borderline", "stretch", "not_eligible", "unknown", "eligible_requirements_only"] = "all"
+    institution: str | None = None
+    trend: Literal["all", "rising", "falling", "stable", "unknown"] = "all"
+
+
+class ProgrammeDetailResponse(ProgrammeSummaryResponse):
+    raw_requirement_text: str | None = None
+    raw_text: str | None = None
+    warnings: list[str] = Field(default_factory=list)
 
 
 class EligibleProgrammesResponse(BaseModel):

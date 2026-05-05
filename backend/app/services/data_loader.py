@@ -33,3 +33,11 @@ def search_text_matches(row: dict[str, Any], query: str | None) -> bool:
         row.get("category"),
     ]
     return any(needle in str(value).casefold() for value in values if value)
+
+
+def find_degree_programme(programme_code: str) -> dict[str, Any] | None:
+    code = programme_code.casefold()
+    for row in load_degree_programmes():
+        if str(row.get("programme_code", "")).casefold() == code:
+            return row
+    return None

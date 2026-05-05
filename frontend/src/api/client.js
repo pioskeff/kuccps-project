@@ -34,7 +34,15 @@ export function getAcademicProfile(grades) {
   });
 }
 
-export function getEligibleProgrammes({ grades, limit = 60, query = "", includeNotEligible = false }) {
+export function getEligibleProgrammes({
+  grades,
+  limit = 60,
+  query = "",
+  includeNotEligible = false,
+  status = "all",
+  institution = "",
+  trend = "all",
+}) {
   return request("/api/programmes/eligible", {
     method: "POST",
     body: JSON.stringify({
@@ -43,8 +51,15 @@ export function getEligibleProgrammes({ grades, limit = 60, query = "", includeN
       query: query || null,
       include_not_eligible: includeNotEligible,
       level: "degree",
+      status,
+      institution: institution || null,
+      trend,
     }),
   });
+}
+
+export function getProgrammeDetail(programmeCode) {
+  return request(`/api/programmes/degree/${encodeURIComponent(programmeCode)}`);
 }
 
 export function getDiplomaProgrammes({ limit = 80, query = "" }) {
