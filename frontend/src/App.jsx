@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { ArrowRight, BookOpen, Bot, Brain, BriefcaseBusiness, ClipboardCheck, Compass, GraduationCap, RefreshCcw } from "lucide-react";
+import { ArrowRight, BookOpen, Bot, Brain, BriefcaseBusiness, CheckCircle2, ClipboardCheck, Compass, GraduationCap, Menu, RefreshCcw, ShieldCheck, X } from "lucide-react";
 import { generateGuidance, getAcademicProfile, getAssessmentQuestions, getBasketRecommendation, getDiplomaProgrammes, getEligibleProgrammes, getProgrammeDetail, getSubjects, scoreAssessment } from "./api/client";
 import AcademicProfile from "./components/AcademicProfile.jsx";
 import BasketStrategy from "./components/BasketStrategy.jsx";
@@ -78,6 +78,7 @@ export default function App() {
   const [guidanceLoading, setGuidanceLoading] = useState(false);
   const [guidanceError, setGuidanceError] = useState("");
   const [activeStep, setActiveStep] = useState("grades");
+  const [menuOpen, setMenuOpen] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
@@ -269,29 +270,125 @@ export default function App() {
             <span>KCSE to KUCCPS guidance</span>
           </div>
         </div>
-        <button className="ghostButton" type="button" onClick={resetSample}>
-          <RefreshCcw size={17} />
-          Sample
-        </button>
+        <nav className="navLinks" aria-label="Primary navigation">
+          <a href="#how-it-works">How it works</a>
+          <a href="#paths">Paths</a>
+          <a href="#guidance-studio">Guidance</a>
+          <a href="#stories">Stories</a>
+        </nav>
+        <div className="navActions">
+          <button className="ghostButton navSample" type="button" onClick={resetSample}>
+            <RefreshCcw size={17} />
+            Sample
+          </button>
+          <a className="primaryButton navCta" href="#guidance-studio">
+            Start guidance
+          </a>
+          <button className="menuButton" type="button" onClick={() => setMenuOpen(true)} aria-label="Open navigation">
+            <Menu size={22} />
+          </button>
+        </div>
       </header>
 
-      <section className="hero">
-        <div>
-          <p className="eyebrow">Guided KUCCPS strategy</p>
-          <h1>Move from KCSE grades to a confident course basket.</h1>
-          <p>
-            Njia combines cutoffs, subject requirements, career fit, and an AI counselor into one student-friendly path.
-          </p>
+      {menuOpen && (
+        <div className="mobileMenu" role="dialog" aria-modal="true" aria-label="Navigation menu">
+          <button className="menuClose" type="button" onClick={() => setMenuOpen(false)} aria-label="Close navigation">
+            <X size={24} />
+          </button>
+          <a href="#how-it-works" onClick={() => setMenuOpen(false)}>How it works</a>
+          <a href="#paths" onClick={() => setMenuOpen(false)}>Paths</a>
+          <a href="#guidance-studio" onClick={() => setMenuOpen(false)}>Guidance studio</a>
+          <a href="#stories" onClick={() => setMenuOpen(false)}>Student stories</a>
         </div>
-        <div className="heroActions">
-          <button className="primaryButton heroButton" type="button" onClick={checkProgrammes} disabled={loading || !canCheck}>
-            Check my options
-            <ArrowRight size={18} />
-          </button>
-          <button className="ghostButton heroButton" type="button" onClick={() => setActiveStep("assessment")} disabled={!canCheck}>
-            Career check
-            <Brain size={18} />
-          </button>
+      )}
+
+      <section className="hero">
+        <div className="heroContent">
+          <p className="eyebrow">Guided KUCCPS strategy</p>
+          <h1>Choosing a course should feel less like panic, <span>and more like direction.</span></h1>
+          <p>
+            Njia gives Kenyan students a calm way to read their KCSE grades, compare KUCCPS options, and build a course basket with an AI counselor beside them.
+          </p>
+          <div className="heroActions">
+            <a className="primaryButton heroButton" href="#guidance-studio">
+              Start your guidance
+              <ArrowRight size={18} />
+            </a>
+            <button className="outlineButton heroButton" type="button" onClick={checkProgrammes} disabled={loading || !canCheck}>
+              Check sample grades
+            </button>
+          </div>
+        </div>
+        <div className="heroPortrait" aria-label="Njia counselor profile">
+          <span>Njia counselor</span>
+          <strong>Amina</strong>
+          <p>“We will look at the grades, the cutoffs, and the person behind them.”</p>
+        </div>
+      </section>
+
+      <section className="trustStrip" aria-label="Trust signals">
+        <span>No paywall</span>
+        <span>KUCCPS-style basket</span>
+        <span>Best-7 calculation</span>
+        <span>Gemini-ready counselor</span>
+        <span>Private local development</span>
+      </section>
+
+      <section className="storySection lightSection" id="how-it-works">
+        <p className="sectionLabel">How it works</p>
+        <div className="sectionIntro">
+          <h2>The work is careful. The experience should feel simple.</h2>
+          <p>Students do not need another cold table of cutoffs. They need a path that explains what is safe, what is ambitious, and what still fits who they are.</p>
+        </div>
+        <div className="stepsGrid">
+          <article>
+            <span>01</span>
+            <h3>Read the academic signal</h3>
+            <p>Enter KCSE grades and Njia calculates the best-7 profile before comparing requirements and cutoffs.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Build a realistic basket</h3>
+            <p>Save programmes and separate them into stretch, competitive, realistic, and safety options.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Bring in the person</h3>
+            <p>The career assessment helps the AI counselor reason beyond eligibility into fit, confidence, and next steps.</p>
+          </article>
+        </div>
+      </section>
+
+      <section className="storySection lightSection compactTop" id="paths">
+        <p className="sectionLabel">Guidance paths</p>
+        <div className="sectionIntro">
+          <h2>Every recommendation answers a worry.</h2>
+        </div>
+        <div className="pathCards">
+          <article>
+            <div className="pathImage academicImage" />
+            <div>
+              <span>Academic fit</span>
+              <h3>“Do my grades actually qualify?”</h3>
+              <p>Best-7 points, mean band, subject requirements, and cutoff risk are brought into one profile.</p>
+            </div>
+          </article>
+          <article>
+            <div className="pathImage basketImage" />
+            <div>
+              <span>Application strategy</span>
+              <h3>“Am I choosing too risky?”</h3>
+              <p>The KUCCPS basket advisor protects ambition with realistic and safer choices.</p>
+            </div>
+          </article>
+          <article>
+            <div className="pathImage careerImage" />
+            <div>
+              <span>Career direction</span>
+              <h3>“Will I like where this leads?”</h3>
+              <p>The 17-question assessment turns interests, values, and anxieties into counselor-ready signals.</p>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -314,7 +411,19 @@ export default function App() {
         </div>
       </section>
 
-      <div className="guidedWorkspace">
+      <section className="guidanceShell" id="guidance-studio">
+        <div className="quoteIntro">
+          <p className="sectionLabel">Guidance studio</p>
+          <h2>Start with the facts. Leave with a plan.</h2>
+          <p>Takes a few minutes. No account. No payment. The system uses your grades and answers only to shape the report in front of you.</p>
+          <div className="microTrust">
+            <span><ShieldCheck size={16} /> No hidden fees</span>
+            <span><CheckCircle2 size={16} /> Print-ready report</span>
+            <span><Bot size={16} /> Mock fallback if AI fails</span>
+          </div>
+        </div>
+
+        <div className="guidedWorkspace">
         <aside className="journeyRail" aria-label="Guidance journey">
           <div className="journeyIntro">
             <Compass size={22} />
@@ -436,7 +545,45 @@ export default function App() {
             />
           )}
         </section>
-      </div>
+        </div>
+      </section>
+
+      <section className="storySection lightSection" id="stories">
+        <p className="sectionLabel">Student stories</p>
+        <div className="sectionIntro">
+          <h2>Guidance should sound like someone is paying attention.</h2>
+        </div>
+        <div className="testimonialGrid">
+          <article>
+            <div className="personAvatar">M</div>
+            <h3>Mary, Kisumu</h3>
+            <p>“I thought I only had one path. Seeing stretch and safety choices together made the application feel less frightening.”</p>
+          </article>
+          <article>
+            <div className="personAvatar">K</div>
+            <h3>Kevin, Thika</h3>
+            <p>“The career questions helped me explain why computing fits me, not just that my points were enough.”</p>
+          </article>
+          <article>
+            <div className="personAvatar">A</div>
+            <h3>Aisha, Mombasa</h3>
+            <p>“The diploma pathway note mattered. It made the backup plan feel like a route, not a failure.”</p>
+          </article>
+        </div>
+      </section>
+
+      <footer className="siteFooter">
+        <div>
+          <strong>Njia</strong>
+          <p>KCSE course guidance with academic rules, career fit, and an AI counselor.</p>
+        </div>
+        <nav>
+          <a href="#how-it-works">How it works</a>
+          <a href="#paths">Paths</a>
+          <a href="#guidance-studio">Start guidance</a>
+        </nav>
+        <small>Built for responsible KUCCPS exploration. Always verify final choices on the official KUCCPS portal.</small>
+      </footer>
     </main>
   );
 }

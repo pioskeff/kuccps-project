@@ -92,7 +92,7 @@ VITE_API_BASE_URL=http://127.0.0.1:8000
 In a second terminal:
 
 ```bat
-cd /d "C:\Users\Pio Skeff\Documents\KUCCPS PROJECT\frontend"
+cd /d "C:\Users\KUCCPS PROJECT\frontend"
 npm run dev -- --port 5173
 ```
 
@@ -115,7 +115,7 @@ python -m unittest discover backend\tests
 Build the frontend:
 
 ```bat
-cd /d "C:\Users\Pio Skeff\Documents\KUCCPS PROJECT\frontend"
+cd /d "C:\Users\KUCCPS PROJECT\frontend"
 npm run build
 ```
 
